@@ -127,6 +127,10 @@ $$
 
 Both points satisfy both original equations. The system has two real solutions.
 
+<img src="figures/figure_19_1_line_parabola_intersections.svg" />
+
+*Figure 19.1. A parabola and a line intersect at two marked points.*
+
 ### Example 3 — A line and a circle
 
 Solve
@@ -160,6 +164,10 @@ $$
 
 Check: $(-4)^2+(-3)^2=25$ and $3^2+4^2=25$; both points also satisfy $y=x+1$.
 
+<img src="figures/figure_19_2_line_circle_intersections.svg" />
+
+*Figure 19.2. A circle and a line share two marked intersection points.*
+
 ## 5. Tangency and the discriminant
 
 When substitution produces a quadratic equation $Ax^2+Bx+C=0$ with $A\ne0$, its discriminant
@@ -183,6 +191,10 @@ Consider the circle $x^2+y^2=25$.
 For the horizontal line $y=5$, substitution gives $x^2+25=25$, hence $x=0$. The line is tangent to the circle at $(0,5)$.
 
 For the horizontal line $y=6$, substitution gives $x^2+36=25$, or $x^2=-11$. There is no real solution, so the line does not meet the circle in the real plane.
+
+<img src="figures/figure_19_3_discriminant_intersection_cases.svg" />
+
+*Figure 19.3. A secant, a tangent, and a disjoint horizontal line illustrate the three intersection cases.*
 
 ## 6. Elimination in nonlinear systems
 
@@ -218,6 +230,10 @@ $$
 $$
 
 There are four points because the equations determine the squares of the coordinates but do not determine their signs.
+
+<img src="figures/figure_19_4_circle_hyperbola_four_solutions.svg" />
+
+*Figure 19.4. A circle and a hyperbola meet at four points, one in each sign combination.*
 
 ### Example 6 — Use symmetry through the sum and product
 
@@ -348,6 +364,10 @@ $$
 
 The parabola boundary is included wherever it lies in the region; the line boundary is excluded. The endpoints $x=-1$ and $x=3$ are not included because the two boundaries meet there and the upper inequality is strict.
 
+<img src="figures/figure_19_5_parabola_line_inequality_region.svg" />
+
+*Figure 19.5. The shaded solution lies above or on the parabola and strictly below the line.*
+
 ### Example 9 — A disk intersected with a half-plane
 
 Consider
@@ -362,6 +382,10 @@ $$
 The first inequality gives the closed disk of radius $5$. The second keeps the half-plane on or above the line $y=x$. The solution is the portion of the disk lying in that half-plane, including the relevant parts of both boundaries.
 
 The point $(0,4)$ belongs to the region because $0^2+4^2=16\leq25$ and $4\geq0$. The point $(4,0)$ is inside the disk but fails $0\geq4$, so it is not in the system's solution set.
+
+<img src="figures/figure_19_6_disk_half_plane_intersection.svg" />
+
+*Figure 19.6. The solution is the part of the closed disk on or above the diagonal boundary.*
 
 ## 11. AND, OR, and boundary inclusion
 
@@ -394,6 +418,10 @@ y\geq x^2/4.
 $$
 
 The solution is the portion of the first quadrant lying below or on the line $x+y=8$ and above or on the parabola $y=x^2/4$. The first two inequalities restrict the context to nonnegative quantities. The remaining two constraints must hold at the same point; checking only one of them is insufficient.
+
+<img src="figures/figure_19_7_feasible_region.svg" />
+
+*Figure 19.7. The feasible region formed by nonnegativity, a capacity limit, and a parabolic constraint.*
 
 ## 13. Computational exploration with Python
 
