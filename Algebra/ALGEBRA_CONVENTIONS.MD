@@ -30,7 +30,7 @@ This document supplements the repository-wide rules in `../Foundations/MATHEMATI
 - Write a fraction with explicit grouping when numerator or denominator contains more than one term: `\frac{a+b}{c+d}`.
 - Use parentheses for negative bases when exponentiation is intended: $(-a)^2$ differs from $-a^2$.
 - For real-valued even roots, the radicand must be nonnegative. For real-valued odd roots, negative radicands are allowed.
-- For $a>0$ and rational $r=p/q$, Chapter 11 defines $a^r$ using the unique positive $q$th root after reducing $p/q$. General irrational real exponents require an exponential/logarithmic definition and are outside the radical rules of Chapter 11.
+- For $a>0$ and rational $r=p/q$, Chapter 11 defines $a^r$ using the unique positive $q$ th root after reducing $p/q$. General irrational real exponents require an exponential/logarithmic definition and are outside the radical rules of Chapter 11.
 - For a rational exponent $p/q$, first reduce $p/q$ to lowest terms with $q>0$. For a negative real base, a real value exists under the convention in Chapter 11 only when the reduced denominator $q$ is odd; negative exponents also require a nonzero base.
 - For zero as a base, positive rational exponents give zero, while zero and negative exponents are undefined under this volume's convention.
 - The principal square root is nonnegative, so $\sqrt{x^2}=\lvert x\rvert$ for real $x$. Do not replace this with $x$ unless $x\geq0$ is known.
@@ -80,7 +80,7 @@ This document supplements the repository-wide rules in `../Foundations/MATHEMATI
 - A zero of a polynomial function is an input $r$ satisfying $P(r)=0$. It is a real-graph x-intercept only when $r$ is real.
 - For a nonzero polynomial, the multiplicity of a root $r$ is the largest positive integer $m$ such that $(x-r)^m$ divides the polynomial over the stated coefficient field.
 - For a real root of a real polynomial, odd multiplicity gives a local sign change and axis crossing; even multiplicity gives no local sign change and axis touching.
-- A nonzero degree-$n$ polynomial has at most $n$ distinct roots over a field and exactly $n$ complex roots counted with multiplicity over $\mathbb C$, by the Fundamental Theorem of Algebra.
+- A nonzero degree- $n$ polynomial has at most $n$ distinct roots over a field and exactly $n$ complex roots counted with multiplicity over $\mathbb C$, by the Fundamental Theorem of Algebra.
 - The Rational Root Theorem applies to integer-coefficient polynomials and provides candidates only. Test each candidate using substitution, the Remainder Theorem, or synthetic division.
 - The leading term controls polynomial end behavior. It does not determine the complete graph between the two ends.
 
@@ -135,7 +135,7 @@ This document supplements the repository-wide rules in `../Foundations/MATHEMATI
 ## Sequences, series, and binomial expansion
 
 - Unless a problem states otherwise, sequence indexing begins at $n=1$. State explicitly when an index begins at $n=0$ or another integer.
-- A sequence lists terms; a series sums terms. Use $a_n$ for a term and $S_N=\sum_{n=1}^{N}a_n$ for the $N$th partial sum.
+- A sequence lists terms; a series sums terms. Use $a_n$ for a term and $S_N=\sum_{n=1}^{N}a_n$ for the $N$ th partial sum.
 - An arithmetic sequence has constant difference $d$ and $a_n=a_1+(n-1)d$. A geometric sequence has recurrence $a_{n+1}=ra_n$ and, with first term $a_1$, $a_n=a_1r^{n-1}$.
 - A ratio test for identifying a geometric pattern must not divide by a zero term. Prefer the recurrence definition when zero terms occur.
 - The arithmetic-series sum is $S_N=N(a_1+a_N)/2$. The finite geometric-series formula $a_1(1-r^N)/(1-r)$ requires $r\ne1$; for $r=1$, use $S_N=Na_1$.
