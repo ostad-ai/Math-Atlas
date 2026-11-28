@@ -39,7 +39,7 @@ $$
 An ordered pair $(u,v)$ is a solution exactly when both $F(u,v)=0$ and $G(u,v)=0$. Thus the solution set is
 
 $$
-S=\{(x,y)\in\mathbb R^2:F(x,y)=0\text{ and }G(x,y)=0\}.
+S=\lbrace(x,y)\in\mathbb R^2:F(x,y)=0\text{ and }G(x,y)=0\rbrace.
 $$
 
 The word **and** matters: satisfying just one equation is not enough. The solution set is the intersection of the two individual curve sets.
