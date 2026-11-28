@@ -84,7 +84,7 @@ $$
 AB+BC=AC.
 $$
 
-The condition “$B$ lies between $A$ and $C$” is essential. The equation is not valid merely because the three points are collinear; their order must be known.
+The condition that $B$ lies between $A$ and $C$ is essential. The equation is not valid merely because the three points are collinear; their order must be known.
 
 ### Example 2 — Use segment addition to solve for a variable
 
