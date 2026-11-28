@@ -90,6 +90,7 @@ An affine model has the form
 $$
 f(x)=mx+b,
 $$
+
 where $m$ is the constant rate of change and $b=f(0)$ is the initial value when zero is an admissible input. For two distinct data points $(x_1,y_1)$ and $(x_2,y_2)$, the line through them has slope
 
 $$
@@ -101,7 +102,7 @@ The slope is a rate with units “output units per input unit.” It is not auto
 For an affine model, a change in input by $\Delta x$ changes the output by exactly
 
 $$
-\Delta f=m\,\Delta x.
+\Delta f=m\cdot\Delta x.
 $$
 
 This relation is exact, not an approximation.
@@ -121,6 +122,10 @@ $$
 $$
 
 Thus $1.25n=15$ and $n=12$. At 12 uses both plans cost 48 units. For fewer than 12 uses Plan A costs less; for more than 12 uses Plan B costs less. This comparison assumes both plans provide the same service and have no other fees or usage limits.
+
+<img src="figures/figure_20_1_comparing_two_plans.svg" />
+
+*Figure 20.1. Cost comparison of Plan A and Plan B, showing their break-even point at 12 uses.*
 
 ## 5. Cost, revenue, profit, and break-even analysis
 
@@ -157,6 +162,7 @@ Suppose fixed cost is 240 units, variable cost is 6 units per item, and price is
 $$
 C(q)=240+6q,\quad R(q)=14q,
 $$
+
 so
 
 $$
@@ -164,6 +170,10 @@ P(q)=8q-240.
 $$
 
 Break-even occurs when $8q-240=0$, so $q=30$. At 30 items, revenue and cost are both 420 units. Producing 31 items gives a modeled profit of 8 units, provided the per-unit assumptions remain valid.
+
+<img src="figures/figure_20_2_break_even_analysis.svg" />
+
+*Figure 20.2. Cost, revenue, and profit in the break-even model.*
 
 ### 5.1 Interpreting a break-even equation
 
@@ -189,6 +199,10 @@ $$
 
 For a nondegenerate rectangle, both side lengths must be positive, so $0<x<20$. The vertex occurs at $x=10$ and gives $A(10)=100$. Since the parabola opens downward, the maximum area is 100 square meters, attained by a 10-meter by 10-meter square. The open endpoints correspond to degenerate rectangles with zero area and are not feasible rectangles.
 
+<img src="figures/figure_20_3_fixed_perimeter_rectangle.svg" />
+
+*Figure 20.3. Area of a rectangle with fixed perimeter, with the maximum at a square.*
+
 ### Example 6 — Three fenced sides beside a wall
 
 A rectangular enclosure uses 72 meters of fencing on three sides; the fourth side lies along a straight wall and needs no fence. Let $x$ be the width perpendicular to the wall and $L$ the length parallel to it. The constraint is
@@ -210,6 +224,10 @@ A(18)=648\text{ square meters}.
 $$
 
 This result assumes the wall is straight, the enclosure is rectangular, and fencing length is measured without gates, thickness, or waste.
+
+<img src="figures/figure_20_4_three_sided_enclosure.svg" />
+
+*Figure 20.4. Area model for an enclosure using fencing on three sides.*
 
 ## 7. Objective functions and feasible sets
 
@@ -236,6 +254,10 @@ $$
 
 The feasible set is their intersection, $[3,8]$. A proposed optimum outside this interval is inadmissible even if it optimizes the unconstrained formula.
 
+<img src="figures/figure_20_7_feasible_interval.svg" />
+
+*Figure 20.7. Intersection of the three interval constraints in Example 7, giving the feasible interval [3, 8].*
+
 ## 8. Optimizing a quadratic on a finite closed interval
 
 Let
@@ -243,6 +265,7 @@ Let
 $$
 f(x)=ax^2+bx+c,\qquad a\ne0,
 $$
+
 on the closed interval $[L,U]$ with $L\leq U$. Completing the square gives
 
 $$
@@ -271,16 +294,19 @@ Maximize
 $$
 f(x)=-3x^2+12x+5
 $$
+
 on $[0,5]$. The vertex input is
 
 $$
 h=-\frac{12}{2(-3)}=2.
 $$
+
 Since $2\in[0,5]$ and the leading coefficient is negative, the maximum is at the vertex:
 
 $$
 f(2)=-12+24+5=17.
 $$
+
 The endpoints give $f(0)=5$ and $f(5)=-10$, confirming the maximum 17. The minimum on this interval is $-10$ at $x=5$.
 
 ### Example 9 — The vertex is outside the feasible interval
@@ -290,7 +316,12 @@ Maximize $g(x)=-(x-7)^2+10$ on $[0,5]$. The vertex input 7 is outside the feasib
 $$
 g(5)=-( -2)^2+10=6.
 $$
+
 The minimum is at the other endpoint, $g(0)=-49+10=-39$. The unconstrained maximum 10 is not attainable because its input is infeasible.
+
+<img src="figures/figure_20_5_vertex_and_interval.svg" />
+
+*Figure 20.5. Comparing a quadratic vertex with a feasible interval: interior and exterior cases.*
 
 ## 9. Integer decision variables
 
@@ -305,17 +336,24 @@ Suppose a simplified profit model is
 $$
 P(q)=-2q^2+19q-20,
 $$
+
 where $q$ must be an integer with $0\leq q\leq10$. The continuous vertex occurs at
 
 $$
 q=-\frac{19}{2(-2)}=\frac{19}{4}=4.75.
 $$
+
 The relevant integer candidates are $q=4$ and $q=5$, together with the interval endpoints. Their profits are
 
 $$
 P(4)=24,\qquad P(5)=25.
 $$
+
 The endpoint values are $P(0)=-20$ and $P(10)=-30$. Thus the maximum feasible integer profit is 25, attained at $q=5$. This example assumes the stated quadratic is valid across the entire integer range.
+
+<img src="figures/figure_20_6_integer_optimization.svg" />
+
+*Figure 20.6. Integer choices for a quadratic profit model; the maximum feasible integer occurs at q = 5.*
 
 ## 10. Constraints from multiple requirements
 
@@ -328,6 +366,7 @@ A supplier requires an order of at least 20 units, storage capacity is at most 7
 $$
 q\in\mathbb Z,\qquad 20\leq q\leq60.
 $$
+
 The storage upper bound 75 is redundant because the stricter upper bound 60 already applies. A redundant constraint can be retained for traceability, but it does not change the feasible set.
 
 ### Example 12 — Distinguish a feasible point from an optimum
@@ -341,7 +380,7 @@ Suppose a feasible region is $0\leq x\leq4$ and $0\leq y\leq3$. The point $(2,2)
 For an affine model $f(x)=mx+b$,
 
 $$
-f(x+\Delta x)-f(x)=m\Delta x.
+f(x+\Delta x)-f(x)=m\cdot\Delta x.
 $$
 
 For a quadratic model $f(x)=ax^2+bx+c$,
@@ -369,6 +408,10 @@ $$
 $$
 
 Indeed, $f(4)=49$ and $f(4.1)=50.92$, so the exact difference is 1.92.
+
+<img src="figures/figure_20_8_finite_change_quadratic.svg" />
+
+*Figure 20.8. The exact finite output change as the input increases from 4 to 4.1.*
 
 ### 11.1 Parameter sensitivity
 
