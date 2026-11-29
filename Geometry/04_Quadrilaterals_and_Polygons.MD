@@ -220,7 +220,7 @@ This also follows from the general polygon formula with $n=4$. The angle sum alo
 
 <img src="figures/figure_04_4_quadrilateral_angle_sum.svg" />
 
-*Figure 4.4. A diagonal divides a convex quadrilateral into two triangles, establishing the $360^\circ$ interior-angle sum.*
+*Figure 4.4. A diagonal divides a convex quadrilateral into two triangles, establishing the* $360^\circ$ *interior-angle sum.*
 
 ### Example 9 — Find a missing quadrilateral angle
 
