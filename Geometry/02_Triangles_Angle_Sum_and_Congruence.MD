@@ -77,7 +77,7 @@ A triangle has side lengths 7, 9, and 12 units. Classify it by sides.
 The **triangle angle-sum theorem** states that the interior angle measures of every Euclidean triangle add to $180^\circ$:
 
 $$
-m\angle A+m\angle B+m\angle C=180^\circ.
+\angle A+\angle B+\angle C=180^\circ.
 $$
 
 ### Why the theorem is true
@@ -133,7 +133,7 @@ The **exterior-angle theorem** gives a second relationship: the measure of an ex
 For triangle $ABC$, if side $\overline{AB}$ is extended through $B$ to a point $E$, then
 
 $$
-m\angle CBE=m\angle A+m\angle C.
+\angle CBE=\angle A+\angle C.
 $$
 
 The adjacent interior angle at $B$ is not one of the remote angles. It is supplementary to the exterior angle.
@@ -185,7 +185,7 @@ $$
 and
 
 $$
-m\angle A=m\angle D,\quad m\angle B=m\angle E,\quad m\angle C=m\angle F.
+\angle A=\angle D,\quad \angle B=\angle E,\quad \angle C=\angle F.
 $$
 
 The order of the letters matters. Writing the vertices in the wrong order states a different correspondence.
@@ -232,7 +232,7 @@ The **included angle** is the angle between the two known sides. It is not enoug
 
 ### Example 10 — Check the included angle
 
-In triangles $ABC$ and $DEF$, $AB=DE=8$, $AC=DF=6$, and $m\angle A=m\angle D=52^\circ$. Determine whether the triangles are congruent.
+In triangles $ABC$ and $DEF$, $AB=DE=8$, $AC=DF=6$, and $\angle A=\angle D=52^\circ$. Determine whether the triangles are congruent.
 
 **Solution.** The two equal sides meet at $A$ in the first triangle and at $D$ in the second. The given equal angles are the included angles. Therefore $\triangle ABC\cong\triangle DEF$ by SAS.
 
@@ -257,7 +257,7 @@ In triangles $ABC$ and $DEF$, suppose $\angle A\cong\angle D$, $\angle B\cong\an
 
 ### Example 12 — Use two angles and the included side
 
-Suppose $m\angle A=m\angle D=42^\circ$, $AB=DE=10$, and $m\angle B=m\angle E=71^\circ$. Determine the criterion and the remaining angle in each triangle.
+Suppose $\angle A=\angle D=42^\circ$, $AB=DE=10$, and $\angle B=\angle E=71^\circ$. Determine the criterion and the remaining angle in each triangle.
 
 **Solution.** The known side $AB$ lies between the two known angles at $A$ and $B$, and $DE$ lies between the corresponding angles at $D$ and $E$. Thus ASA applies. The third angle is $180^\circ-42^\circ-71^\circ=67^\circ$ in each triangle, and $\triangle ABC\cong\triangle DEF$.
 
@@ -407,7 +407,7 @@ Give exact angle measures. For congruence questions, state the vertex correspond
 ### D. CPCTC and proof
 
 21. Given $\triangle ABC\cong\triangle DEF$, $AB=4x-3$, and $DE=17$. Find $x$.
-22. Given $\triangle PQR\cong\triangle XYZ$, $m\angle Q=5x+10$ degrees and $m\angle Y=85^\circ$. Find $x$.
+22. Given $\triangle PQR\cong\triangle XYZ$, $\angle Q=5x+10$ degrees and $\angle Y=85^\circ$. Find $x$.
 23. **Given:** $AB=DE$, $AC=DF$, and $\angle A\cong\angle D$. **Prove:** $BC=EF$.
 24. **Given:** $\angle P\cong\angle X$, $PQ=XY$, and $\angle Q\cong\angle Y$. **Prove:** $\triangle PQR\cong\triangle XYZ$.
 25. A triangle has interior angles $(2x+5)^\circ$, $(x+15)^\circ$, and $(3x-20)^\circ$. Find $x$ and classify the triangle by angles.
