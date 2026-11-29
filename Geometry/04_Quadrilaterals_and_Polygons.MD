@@ -420,6 +420,10 @@ A **kite** is a quadrilateral with two pairs of adjacent equal sides. In the inc
 
 The other pair of opposite angles are equal when the kite is symmetric in this usual non-rhombus configuration. The diagonals are not generally equal, and the kite is not generally a parallelogram.
 
+<img src="figures/figure_04_12_kite_properties.svg" />
+
+*Figure 4.12. A kite has two pairs of adjacent equal sides; its symmetry diagonal bisects the other diagonal at a right angle.*
+
 ## 18. Choosing a useful quadrilateral test
 
 The most efficient classification test depends on the information provided:
