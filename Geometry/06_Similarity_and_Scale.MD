@@ -347,9 +347,11 @@ Thus $DE=20\cdot\frac{1}{4}=5$.
 
 ## 13. Similar polygons
 
-Two polygons with the same number of sides are similar if their corresponding angles are equal and their corresponding side lengths are proportional. Their vertices must correspond in the same cyclic order.
+Two polygons with the same number of sides are similar when their corresponding angles are equal and their corresponding side lengths are proportional. Their vertices must correspond in the same cyclic order.
 
-For quadrilaterals, all four corresponding angles must be equal and all four corresponding side ratios must match. Equal angles alone are not enough to prove two quadrilaterals similar; different rectangles, for example, can have all right angles but different length-to-width ratios.
+**Triangles are a special case.** For two triangles, equality of just two pairs of corresponding angles is enough to prove similarity (the AA criterion). The third pair of angles must then be equal because the angles in each triangle sum to $180^\circ$; the corresponding side lengths are consequently proportional. Thus, having all three corresponding angles equal (AAA) is certainly sufficient, but checking all three is unnecessary: two pairs already establish similarity.
+
+For quadrilaterals and polygons with more sides, equal corresponding angles alone are not generally enough. For example, different rectangles all have four right angles, but they are similar only when their length-to-width ratios also match. In those cases, the corresponding side lengths must be proportional as well.
 
 ### Example 17 — Test two rectangles for similarity
 

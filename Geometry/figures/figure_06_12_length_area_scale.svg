@@ -1,33 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
-<title id="title">Length and area scale differently</title><desc id="desc">Linear measurements scale by k; areas of similar figures scale by k squared.</desc>
+<title id="title">Length and area scale differently</title><desc id="desc">Dimension arrows show how the sides of a similar rectangle scale by k; a separate summary shows that area scales by k squared.</desc>
 <metadata>Created by Math-Atlas. Geometry 06 visual system v1.0.</metadata>
-<defs><pattern id="wm" width="310" height="180" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><text x="10" y="90" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#16324F" fill-opacity="0.055">MATH-ATLAS</text></pattern></defs>
+<defs><pattern id="wm" width="310" height="180" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><text x="10" y="90" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#16324F" fill-opacity="0.045">MATH-ATLAS</text></pattern>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0,0 L7,3.5 L0,7 z" fill="#64748B"/></marker></defs>
 <rect width="960" height="640" fill="#F8FBFD"/>
 <rect width="960" height="12" fill="#16324F"/><rect width="120" height="12" fill="#2A9D8F"/>
-<text x="70" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#2A9D8F" font-weight="bold" text-anchor="start" letter-spacing="2.2">GEOMETRY  |  SIMILARITY AND SCALE</text>
-<text x="70" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#16324F" font-weight="bold" text-anchor="start" >Length and area scale differently</text>
-<text x="70" y="113" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#64748B" font-weight="normal" text-anchor="start" >Linear measurements scale by k; areas of similar figures scale by k squared.</text>
+<text x="70" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#2A9D8F" font-weight="bold" letter-spacing="2.2">GEOMETRY  |  SIMILARITY AND SCALE</text>
+<text x="70" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#16324F" font-weight="bold">Length and area scale differently</text>
+<text x="70" y="113" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#64748B">Lengths and perimeter scale by k, but area scales by k².</text>
 <rect x="54" y="135" width="852" height="438" rx="16" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1.5"/>
 <rect x="55" y="136" width="850" height="436" rx="16" fill="url(#wm)"/>
-
-<rect x="130" y="235" width="210" height="135" rx="0" fill="#E5F1F8" stroke="#2878B5" stroke-width="4"/>
-<rect x="545" y="165" width="315" height="203" rx="0" fill="#FCEEDB" stroke="#E58A2B" stroke-width="4"/>
-<text x="235" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#2878B5" font-weight="bold" text-anchor="middle" >Original</text>
-<text x="700" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#E58A2B" font-weight="bold" text-anchor="middle" >Image, scale factor k</text>
-<text x="235" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#16324F" font-weight="bold" text-anchor="middle" >l by w</text>
-<text x="700" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#16324F" font-weight="bold" text-anchor="middle" >k l by k w</text>
-<text x="480" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#2A9D8F" font-weight="bold" text-anchor="middle" >Length and perimeter</text>
-<text x="480" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16324F" font-weight="bold" text-anchor="middle" >multiply by k</text>
-<text x="480" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#C4514A" font-weight="bold" text-anchor="middle" >Area multiplies by k squared</text>
-<text x="480" y="475" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#2878B5" font-weight="bold" text-anchor="middle" >Length ratio = k</text>
-<text x="480" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#E58A2B" font-weight="bold" text-anchor="middle" >Area ratio = k squared</text>
-
-
-      <line x1="62" y1="590" x2="898" y2="590" stroke="#DCE4EB" stroke-width="1.5"/>
-      <rect x="72" y="602" width="28" height="24" rx="5" fill="#16324F"/>
-      <path d="M78 620 L78 608 L94 608 M78 616 Q84 612 88 615 T95 610" fill="none" stroke="#2A9D8F" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="94" cy="608" r="2.4" fill="#C4514A"/>
-      <text x="112" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-weight="bold" text-anchor="start" >MATH-ATLAS</text>
-      <text x="890" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" font-weight="bold" text-anchor="end" >GEOMETRY 06  |  FIGURE 6.12</text>
-    
-</svg>
+<rect x="145" y="278" width="190" height="118" fill="#E5F1F8" stroke="#2878B5" stroke-width="4"/><rect x="610" y="235" width="266" height="165.5" fill="#FCEEDB" stroke="#E58A2B" stroke-width="4"/><text x="240" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#2878B5" font-weight="bold" text-anchor="middle" >Original rectangle</text><text x="743" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#E58A2B" font-weight="bold" text-anchor="middle" >Scaled image</text><line x1="145" y1="260" x2="335" y2="260" stroke="#64748B" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="240" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#16324F" font-weight="bold" text-anchor="middle" >l</text><line x1="125" y1="278" x2="125" y2="396" stroke="#64748B" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="112" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#16324F" font-weight="bold" text-anchor="end" >w</text><line x1="610" y1="216" x2="876" y2="216" stroke="#64748B" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="743" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#16324F" font-weight="bold" text-anchor="middle" >k·l</text><line x1="590" y1="235" x2="590" y2="400" stroke="#64748B" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="577" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#16324F" font-weight="bold" text-anchor="end" >k·w</text><text x="240" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#2878B5" font-weight="bold" text-anchor="middle" >Area = l·w</text><text x="743" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#E58A2B" font-weight="bold" text-anchor="middle" >Area = (k·l)(k·w)</text><rect x="92" y="455" width="365" height="86" rx="12" fill="#EAF3F8" stroke="#BFD7E7" stroke-width="1.5"/><rect x="503" y="455" width="365" height="86" rx="12" fill="#FFF2E5" stroke="#F0D2AE" stroke-width="1.5"/><text x="274" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2878B5" font-weight="bold" text-anchor="middle" >LENGTHS AND PERIMETER</text><text x="274" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#16324F" font-weight="bold" text-anchor="middle" >multiply by k</text><text x="685" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#E58A2B" font-weight="bold" text-anchor="middle" >AREA</text><text x="685" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#16324F" font-weight="bold" text-anchor="middle" >multiplies by k²</text><line x1="62" y1="590" x2="898" y2="590" stroke="#DCE4EB" stroke-width="1.5"/>
+<rect x="72" y="602" width="28" height="24" rx="5" fill="#16324F"/>
+<path d="M78 620 L78 608 L94 608 M78 616 Q84 612 88 615 T95 610" fill="none" stroke="#2A9D8F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="94" cy="608" r="2.4" fill="#C4514A"/>
+<text x="112" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-weight="bold">MATH-ATLAS</text>
+<text x="890" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" font-weight="bold" text-anchor="end">GEOMETRY 06  |  FIGURE 6.12</text></svg>
