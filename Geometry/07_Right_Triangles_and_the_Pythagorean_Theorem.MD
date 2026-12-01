@@ -375,7 +375,7 @@ Let $D$ be the foot of the altitude from $C$ to hypotenuse $AB$ in right triangl
 The similarity in the previous section gives three useful equations:
 
 $$
-h^2=mn,\qquad b^2=cm,\qquad a^2=cn.
+h^2=m\cdot n,\qquad b^2=c\cdot m,\qquad a^2=c\cdot n.
 $$
 
 The altitude is the geometric mean of the two hypotenuse segments. Each leg is the geometric mean of the whole hypotenuse and the adjacent segment of the hypotenuse. A further relation is
@@ -384,25 +384,25 @@ $$
 ab=ch.
 $$
 
-These equations follow from proportions in the similar triangles. For example, comparing the original triangle and the smaller triangle adjacent to $A$ gives $AB/AC=AC/AD$, hence $c/b=b/m$ and $b^2=cm$. Multiplying $a^2=cn$ and $b^2=cm$ gives $a^2b^2=c^2mn=c^2h^2$. Since all lengths are positive, taking square roots gives $ab=ch$.
+These equations follow from proportions in the similar triangles. For example, comparing the original triangle and the smaller triangle adjacent to $A$ gives $AB/AC=AC/AD$, hence $c/b=b/m$ and $b^2=c\cdot m$. Multiplying $a^2=c\cdot n$ and $b^2=c\cdot m$ gives $a^2b^2=c^2\cdot m\cdot n=c^2h^2$. Since all lengths are positive, taking square roots gives $ab=ch$.
 
 ### Example 20 — Find the altitude and hypotenuse
 
 The altitude to the hypotenuse divides it into segments of 9 cm and 16 cm. Find the altitude and the whole hypotenuse.
 
-**Solution.** Since $h^2=mn$, the altitude is $h=\sqrt{9\cdot16}=12$ cm. The hypotenuse is $c=9+16=25$ cm.
+**Solution.** Since $h^2=m\cdot n$, the altitude is $h=\sqrt{9\cdot16}=12$ cm. The hypotenuse is $c=9+16=25$ cm.
 
 ### Example 21 — Find a leg using a projection
 
 A right triangle has hypotenuse 25 cm. The projection of one leg onto the hypotenuse is 9 cm. Find that leg.
 
-**Solution.** The leg theorem gives $b^2=cm=25\cdot9=225$. Therefore $b=15$ cm.
+**Solution.** The leg theorem gives $b^2=c\cdot m=25\cdot9=225$. Therefore $b=15$ cm.
 
 ### Example 22 — Recover a hypotenuse segment
 
 A leg has length 12 cm and the whole hypotenuse is 20 cm. Find the projection of that leg onto the hypotenuse.
 
-**Solution.** Let the projection be $m$. From $b^2=cm$, we obtain $m=b^2/c=144/20=7.2$ cm.
+**Solution.** Let the projection be $m$. From $b^2=c\cdot m$, we obtain $m=b^2/c=144/20=7.2$ cm.
 
 ## 15. Choosing a method in a multi-step problem
 
