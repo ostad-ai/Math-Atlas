@@ -138,12 +138,12 @@ The central angle $\angle AOB$ measures $84^\circ$. Find the measure of minor ar
 
 ### Example 7 — Find a major arc
 
-The minor arc $\widehat{AB}$ measures $110^\circ$. Find the major arc from $A$ to $B$.
+The minor arc $\widehat{AB}$ measures $110^\circ$. Let $C$ be a point on the major arc from $A$ to $B$. Find the measure of the major arc $\widehat{ACB}$.
 
 **Solution.** The two arcs make a complete circle:
 
 $$
-360^\circ-110^\circ=250^\circ.
+\widehat{ACB}=360^\circ-110^\circ=250^\circ.
 $$
 
 The major arc measures $250^\circ$.
@@ -188,12 +188,12 @@ $$
 
 ### Example 9 — Find an intercepted arc
 
-An inscribed angle measures $38^\circ$. Find the measure of its intercepted arc.
+The inscribed angle $\angle ACB$ measures $38^\circ$. Find the measure of its intercepted arc, the arc from $A$ to $B$ that does not contain $C$. Let $D$ be a point on that intercepted minor arc, so the arc is named arc $ADB$.
 
-**Solution.** The arc is twice the inscribed angle:
+**Solution.** The measure of an intercepted arc is twice the inscribed angle:
 
 $$
-\widehat{AB}=2\cdot38^\circ=76^\circ.
+\text{arc }ADB=2\cdot38^\circ=76^\circ.
 $$
 
 ## 9. Angles that intercept the same arc
