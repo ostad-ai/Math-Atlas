@@ -25,7 +25,7 @@ By the end of this chapter, you should be able to:
 
 You should know angle measure, triangle congruence and similarity, the Pythagorean theorem, proportions, and area formulas for plane figures. A **circle** is the set of all points in a plane at a fixed distance from one point. Its interior together with its boundary is called the **disk**.
 
-A circle with center $O$ and radius $r$ may be named circle $O$. Points on the circle are written with capital letters. The measure of an arc is written $m\widehat{AB}$, and the measure of an angle is written $m\angle AOB$. In diagrams, a letter naming an arc may be written above the endpoint letters with an arc symbol.
+A circle with center $O$ and radius $r$ may be named circle $O$. Points on the circle are written with capital letters. An arc is named by placing a curved arc symbol above its endpoint letters, as in $\widehat{AB}$; an angle is named with the angle symbol, as in $\angle AOB$. In this chapter, these symbols also stand for the numerical measures used in equations, so no $m$ prefix is written. A degree symbol ($^\circ$) indicates degree measure.
 
 Unless stated otherwise, an arc measure is in degrees, a central angle is between $0^\circ$ and $360^\circ$, and a minor arc has measure less than $180^\circ$.
 
@@ -134,7 +134,7 @@ A complete circle measures $360^\circ$. Therefore, when a minor arc and its corr
 
 The central angle $\angle AOB$ measures $84^\circ$. Find the measure of minor arc $\widehat{AB}$.
 
-**Solution.** A central angle and its intercepted minor arc have the same measure. Therefore $m\widehat{AB}=84^\circ$.
+**Solution.** A central angle and its intercepted minor arc have the same measure. Therefore $\widehat{AB}=84^\circ$.
 
 ### Example 7 — Find a major arc
 
@@ -167,7 +167,7 @@ An **inscribed angle** has its vertex on the circle and its sides are chords. It
 **Inscribed-angle theorem.** The measure of an inscribed angle is half the measure of its intercepted arc:
 
 $$
-m\angle ACB=\frac{1}{2}m\widehat{AB}.
+\angle ACB=\frac{1}{2}\widehat{AB}.
 $$
 
 <img src="figures/figure_08_5_inscribed_angle.svg" />
@@ -183,7 +183,7 @@ An inscribed angle intercepts an arc measuring $124^\circ$. Find the angle measu
 **Solution.** An inscribed angle is half its intercepted arc:
 
 $$
-m\angle=\frac{124^\circ}{2}=62^\circ.
+\angle=\frac{124^\circ}{2}=62^\circ.
 $$
 
 ### Example 9 — Find an intercepted arc
@@ -193,7 +193,7 @@ An inscribed angle measures $38^\circ$. Find the measure of its intercepted arc.
 **Solution.** The arc is twice the inscribed angle:
 
 $$
-m\widehat{AB}=2\cdot38^\circ=76^\circ.
+\widehat{AB}=2\cdot38^\circ=76^\circ.
 $$
 
 ## 9. Angles that intercept the same arc
@@ -217,7 +217,7 @@ Two inscribed angles intercept the same arc. One measures $43^\circ$. Find the o
 A **cyclic quadrilateral** is a quadrilateral whose four vertices lie on one circle. Its opposite angles are supplementary:
 
 $$
-m\angle A+m\angle C=180^\circ,\qquad m\angle B+m\angle D=180^\circ.
+\angle A+\angle C=180^\circ,\qquad \angle B+\angle D=180^\circ.
 $$
 
 <img src="figures/figure_08_7_cyclic_quadrilateral.svg" />
@@ -301,7 +301,7 @@ When two chords intersect inside a circle, each of the angles formed has measure
 For chords $AB$ and $CD$ intersecting at $P$, one pair of vertical angles satisfies
 
 $$
-m\angle APC=\frac{1}{2}\left(m\widehat{AC}+m\widehat{BD}\right).
+\angle APC=\frac{1}{2}\left(\widehat{AC}+\widehat{BD}\right).
 $$
 
 <img src="figures/figure_08_10_intersecting_chords.svg" />
@@ -317,7 +317,7 @@ Two chords intersect inside a circle. The intercepted arcs for an angle and its 
 **Solution.**
 
 $$
-m\angle=\frac{110^\circ+50^\circ}{2}=80^\circ.
+\angle=\frac{110^\circ+50^\circ}{2}=80^\circ.
 $$
 
 ### Example 16 — Use the intersecting-chords length relationship
@@ -349,7 +349,7 @@ Two secants from an external point intercept a far arc of $154^\circ$ and a near
 **Solution.**
 
 $$
-m\angle=\frac{154^\circ-66^\circ}{2}=44^\circ.
+\angle=\frac{154^\circ-66^\circ}{2}=44^\circ.
 $$
 
 ## 15. Segment products: the power-of-a-point relationships
@@ -466,11 +466,13 @@ $$
 
 ## 18. Arc length
 
-The degree measure of an arc tells what fraction of a full turn it represents. The **arc length** is the same fraction of the full circumference. If a central angle has measure $\theta$ degrees and the radius is $r$, then
+The **arc length** is the distance measured along the circle between the arc's endpoints. When the central angle $\theta$ is measured in **radians**, the arc length is given directly by
 
 $$
-s=\frac{\theta}{360^\circ}\cdot2\pi r.
+s=r\theta.
 $$
+
+The angle must be in radians in this formula. If an angle is supplied in degrees, convert it first using $180^\circ=\pi$ radians.
 
 <img src="figures/figure_08_13_circle_measurements.svg" />
 
@@ -482,19 +484,27 @@ Use the central angle that intercepts the chosen arc. The formula works for mino
 
 A circle has radius 9 cm. Find the length of the minor arc intercepted by a central angle of $80^\circ$.
 
-**Solution.**
+**Solution.** First convert the angle to radians:
 
 $$
-s=\frac{80}{360}\cdot2\pi\cdot9=4\pi\text{ cm}.
+80^\circ=\frac{80\pi}{180}=\frac{4\pi}{9}\text{ radians}.
+$$
+
+Then use $s=r\theta$:
+
+$$
+s=9\cdot\frac{4\pi}{9}=4\pi\text{ cm}.
 $$
 
 ## 19. Sector area
 
-A **sector** is the region bounded by two radii and the arc between them. Its area is the same fraction of the circle's area as its central angle is of $360^\circ$:
+A **sector** is the region bounded by two radii and the arc between them. When its central angle $\theta$ is measured in **radians**, the sector area is
 
 $$
-A_{\text{sector}}=\frac{\theta}{360^\circ}\cdot\pi r^2.
+A_{\text{sector}}=\frac{1}{2}r^2\theta.
 $$
+
+As with the arc-length formula, $\theta$ must be in radians. Convert a degree measure before substituting it.
 
 A sector's boundary consists of two radii and an arc. Its area is measured in square units; the length of the curved boundary is measured in linear units. These quantities should not be confused.
 
@@ -502,10 +512,16 @@ A sector's boundary consists of two radii and an arc. Its area is measured in sq
 
 A sector has radius 6 cm and central angle $150^\circ$. Find its area.
 
-**Solution.**
+**Solution.** Convert the angle to radians:
 
 $$
-A_{\text{sector}}=\frac{150}{360}\cdot\pi\cdot6^2=15\pi\text{ cm}^2.
+150^\circ=\frac{150\pi}{180}=\frac{5\pi}{6}\text{ radians}.
+$$
+
+Then use $A_{\text{sector}}=\frac12r^2\theta$:
+
+$$
+A_{\text{sector}}=\frac12\cdot6^2\cdot\frac{5\pi}{6}=15\pi\text{ cm}^2.
 $$
 
 ## 20. Composite circular regions and multi-step problems
@@ -545,6 +561,7 @@ A good multi-step solution labels the radius or diameter first, identifies the r
 - **Using diameter in the area formula as though it were radius:** halve the diameter before squaring.
 - **Confusing arc measure and arc length:** degrees describe an angle; centimetres or metres describe a length.
 - **Confusing sector area and arc length:** one is measured in square units and the other in linear units.
+- **Substituting degrees into a radian formula:** convert the central angle to radians before using $s=r\theta$ or $A_{\text{sector}}=\frac12r^2\theta$.
 - **Rounding too early:** retain exact expressions involving $\pi$ until the requested final approximation.
 
 ## 22. Exercises
@@ -591,6 +608,8 @@ Show the theorem or formula used. Include units in measurement problems, and giv
 27. Two chords intersect inside a circle. The arcs intercepted by an angle and its vertical angle measure $128^\circ$ and $72^\circ$. Find the angle.
 
 ### E. Circumference, area, and sectors
+
+For Exercises 32–34, convert the given central angle to radians before using the arc-length or sector-area formula.
 
 28. Find the exact circumference of a circle with radius 7 cm.
 29. Find the exact circumference of a circle with diameter 18 m.
@@ -656,7 +675,7 @@ Show the theorem or formula used. Include units in measurement problems, and giv
 - Angles formed by intersecting chords inside a circle use half the sum of the opposite intercepted arcs. Exterior secant angles use half the difference of the far and near arcs.
 - Intersecting-chord, secant–secant, and tangent–secant length relationships are expressed through power of a point.
 - Circumference is $2\pi r$ and area is $\pi r^2$.
-- Arc length and sector area are the corresponding fractions of the full circumference and full disk area.
+- When $\theta$ is in radians, arc length is $s=r\theta$ and sector area is $A_{\text{sector}}=\frac12r^2\theta$.
 - Exact expressions involving $\pi$ should be kept until a decimal approximation is requested; linear and square units must be distinguished.
 
 ## Further study
