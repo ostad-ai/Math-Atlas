@@ -126,7 +126,11 @@ Two chords of the same circle have equal lengths. The perpendicular distance fro
 
 An **arc** is a connected part of a circle's circumference between two endpoints. A **minor arc** is shorter than a semicircle and has measure less than $180^\circ$. A **major arc** is longer than a semicircle and has measure greater than $180^\circ$. A **semicircle** is half a circle and has measure $180^\circ$; its endpoints are the endpoints of a diameter.
 
-A two-letter arc name, such as $\widehat{AB}$, normally denotes the minor arc. A three-letter name, such as $\widehat{ACB}$, identifies the arc from $A$ to $B$ that passes through $C$; this is useful when the major arc must be specified.
+A two-letter arc name, such as $\widehat{AB}$, normally denotes the minor arc. A three-letter name identifies the arc from $A$ to $B$ that passes through $C$; this form is useful when the major arc must be specified. One example of this notation is:
+
+$$
+\widehat{ACB}
+$$
 
 A complete circle measures $360^\circ$. Therefore, when a minor arc and its corresponding major arc share the same endpoints, their measures add to $360^\circ$.
 
@@ -138,7 +142,7 @@ The central angle $\angle AOB$ measures $84^\circ$. Find the measure of minor ar
 
 ### Example 7 — Find a major arc
 
-The minor arc $\widehat{AB}$ measures $110^\circ$. Let $C$ be a point on the major arc from $A$ to $B$. Find the measure of the major arc $\widehat{ACB}$.
+The minor arc $\widehat{AB}$ measures $110^\circ$. Let $C$ be a point on the major arc from $A$ to $B$. Find the measure of the major arc that passes through $C$.
 
 **Solution.** The two arcs make a complete circle:
 
@@ -188,7 +192,7 @@ $$
 
 ### Example 9 — Find an intercepted arc
 
-The inscribed angle $\angle ACB$ measures $38^\circ$. Find the measure of the intercepted minor arc from $A$ to $B$ that does not contain $C$. Let $D$ be a point on this minor arc; its three-letter name is $\widehat{ADB}$.
+The inscribed angle $\angle ACB$ measures $38^\circ$. Find the measure of the intercepted minor arc from $A$ to $B$ that does not contain $C$. Let $D$ be a point on this minor arc; use $D$ as the middle letter when naming the arc.
 
 **Solution.** The measure of an intercepted arc is twice the inscribed angle:
 
