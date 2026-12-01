@@ -188,12 +188,12 @@ $$
 
 ### Example 9 — Find an intercepted arc
 
-The inscribed angle $\angle ACB$ measures $38^\circ$. Find the measure of its intercepted arc, the arc from $A$ to $B$ that does not contain $C$. Let $D$ be a point on that intercepted minor arc, so the arc is named arc $ADB$.
+The inscribed angle $\angle ACB$ measures $38^\circ$. Find the measure of the intercepted minor arc from $A$ to $B$ that does not contain $C$. Let $D$ be a point on this minor arc; its three-letter name is $\widehat{ADB}$.
 
 **Solution.** The measure of an intercepted arc is twice the inscribed angle:
 
 $$
-\text{arc }ADB=2\cdot38^\circ=76^\circ.
+\widehat{ADB}=2\cdot38^\circ=76^\circ.
 $$
 
 ## 9. Angles that intercept the same arc
