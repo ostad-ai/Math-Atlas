@@ -330,7 +330,7 @@ where $m$ is the slope and $b$ is the y-intercept. The y-intercept is the y-coor
 
 <img src="figures/figure_09_10_slope_intercept.svg" />
 
-*Figure 9.10. In slope-intercept form, $b$ gives the y-intercept and $m$ gives the rise per unit run.*
+*Figure 9.10. In slope-intercept form,* $b$ *gives the y-intercept and* $m$ *gives the rise per unit run.*
 
 The slope can be used to plot additional points from the y-intercept. A fractional slope should be interpreted as a ratio: numerator for vertical change, denominator for horizontal change.
 
