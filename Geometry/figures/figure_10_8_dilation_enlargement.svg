@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">Dilation with scale factor 2</title>
+<desc id="desc">A triangle enlarged by dilation centered at the origin with scale factor 2; image coordinates are doubled.</desc>
+<metadata>Created by Math-Atlas. Graph Design System v1.0.</metadata>
+<defs><pattern id="wm" width="310" height="150" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><text x="0" y="78" font-family="Arial" font-size="24" font-weight="700" fill="#16324F" opacity="0.035">MATH-ATLAS</text></pattern><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#E58A2B"/></marker></defs>
+<rect width="960" height="640" fill="#F4F7FA"/>
+<rect x="24" y="24" width="912" height="568" rx="18" fill="white" stroke="#E2E8F0"/>
+<rect x="24" y="24" width="912" height="568" rx="18" fill="url(#wm)"/>
+<text x="55" y="70" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#16324F">Dilation with scale factor 2</text>
+<rect x="95" y="105" width="770" height="440" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+<line x1="95.0" y1="105" x2="95.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="95.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-7</text>
+<line x1="150.0" y1="105" x2="150.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="150.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-6</text>
+<line x1="205.0" y1="105" x2="205.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="205.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-5</text>
+<line x1="260.0" y1="105" x2="260.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="260.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-4</text>
+<line x1="315.0" y1="105" x2="315.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="315.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-3</text>
+<line x1="370.0" y1="105" x2="370.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="370.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-2</text>
+<line x1="425.0" y1="105" x2="425.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="425.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-1</text>
+<line x1="480.0" y1="105" x2="480.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<line x1="535.0" y1="105" x2="535.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="535.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">1</text>
+<line x1="590.0" y1="105" x2="590.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="590.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">2</text>
+<line x1="645.0" y1="105" x2="645.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="645.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">3</text>
+<line x1="700.0" y1="105" x2="700.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="700.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">4</text>
+<line x1="755.0" y1="105" x2="755.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="755.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">5</text>
+<line x1="810.0" y1="105" x2="810.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="810.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">6</text>
+<line x1="865.0" y1="105" x2="865.0" y2="545" stroke="#DCE4EB" stroke-width="1"/>
+<text x="865.0" y="567" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">7</text>
+<line x1="95" y1="545.0" x2="865" y2="545.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="550.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-5</text>
+<line x1="95" y1="501.0" x2="865" y2="501.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="506.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-4</text>
+<line x1="95" y1="457.0" x2="865" y2="457.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="462.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-3</text>
+<line x1="95" y1="413.0" x2="865" y2="413.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="418.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-2</text>
+<line x1="95" y1="369.0" x2="865" y2="369.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="374.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">-1</text>
+<line x1="95" y1="325.0" x2="865" y2="325.0" stroke="#DCE4EB" stroke-width="1"/>
+<line x1="95" y1="281.0" x2="865" y2="281.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="286.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">1</text>
+<line x1="95" y1="237.0" x2="865" y2="237.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="242.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">2</text>
+<line x1="95" y1="193.0" x2="865" y2="193.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="198.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">3</text>
+<line x1="95" y1="149.0" x2="865" y2="149.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="154.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">4</text>
+<line x1="95" y1="105.0" x2="865" y2="105.0" stroke="#DCE4EB" stroke-width="1"/>
+<text x="78" y="110.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">5</text>
+<line x1="95" y1="325.0" x2="873" y2="325.0" stroke="#16324F" stroke-width="2.3" marker-end="url(#arr)"/>
+<line x1="480.0" y1="545" x2="480.0" y2="97" stroke="#16324F" stroke-width="2.3" marker-end="url(#arr)"/>
+<text x="857" y="315.0" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="650" text-anchor="middle" fill="#16324F">x</text>
+<text x="495.0" y="115" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="650" text-anchor="middle" fill="#16324F">y</text>
+<text x="494.0" y="343.0" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#64748B">O</text>
+<text x="55" y="572" font-family="Inter,Arial,sans-serif" font-size="12" fill="#64748B">Math-Atlas  |  Geometry 10</text>
+<g transform="translate(842 558)"><path d="M0 0 L18 -10 L36 0 L18 10 Z" fill="none" stroke="#2878B5" stroke-width="2"/><path d="M18 -10 V10" stroke="#2878B5" stroke-width="2"/></g>
+<polygon points="535.0,281.0 645.0,281.0 535.0,237.0" fill="#2878B5" fill-opacity="0.1" stroke="#2878B5" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="590.0,237.0 810.0,237.0 590.0,149.0" fill="#2A9D8F" fill-opacity="0.13" stroke="#2A9D8F" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="535.0" cy="281.0" r="5.5" fill="#2878B5" stroke="white" stroke-width="2"/><rect x="500.0" y="254.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="521.0" y="269.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2878B5">A</text>
+<circle cx="645.0" cy="281.0" r="5.5" fill="#2878B5" stroke="white" stroke-width="2"/><rect x="610.0" y="254.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="631.0" y="269.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2878B5">B</text>
+<circle cx="535.0" cy="237.0" r="5.5" fill="#2878B5" stroke="white" stroke-width="2"/><rect x="500.0" y="210.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="521.0" y="225.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2878B5">C</text>
+<circle cx="590.0" cy="237.0" r="5.5" fill="#2A9D8F" stroke="white" stroke-width="2"/><rect x="583.0" y="210.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="604.0" y="225.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2A9D8F">A′</text>
+<circle cx="810.0" cy="237.0" r="5.5" fill="#2A9D8F" stroke="white" stroke-width="2"/><rect x="803.0" y="210.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="824.0" y="225.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2A9D8F">B′</text>
+<circle cx="590.0" cy="149.0" r="5.5" fill="#2A9D8F" stroke="white" stroke-width="2"/><rect x="583.0" y="122.0" width="42.0" height="25" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="604.0" y="137.0" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="650" text-anchor="middle" fill="#2A9D8F">C′</text>
+<rect x="579.9" y="483.0" width="260.2" height="27" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE4EB" stroke-width="1"/><text x="710" y="500" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="650" text-anchor="middle" fill="#2A9D8F">Center O, scale factor 2</text>
+</svg>
