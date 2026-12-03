@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="svg-title svg-desc">
 <title id="svg-title">Figure 11.2. Prisms and pyramids</title>
-<desc id="svg-desc">A triangular prism and a square pyramid are compared. Solid strokes indicate visible edges; dashed strokes indicate hidden edges. The prism has two congruent, parallel triangular bases joined by lateral faces. The pyramid has one square base and triangular lateral faces meeting at an apex.</desc>
+<desc id="svg-desc">A triangular prism and a square pyramid are compared. Solid strokes indicate visible edges; dashed strokes indicate hidden edges. On the prism, the two far edges of the lower quadrilateral lateral face are hidden: the rear transverse edge and the left longitudinal edge. The two sloping edges meeting at the far upper vertex of the distant triangular base are visible. On the pyramid, the left base edge, the rear base edge, and the apex edge to the far rear-left base vertex are hidden.</desc>
 <metadata>Creator: Math-Atlas. Visual standard: Math-Atlas Graph Design System v1.0.</metadata>
 <defs>
   <pattern id="wm" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)">
@@ -29,19 +29,21 @@
   <polygon points="185,295 125,400 315,330 375,225" fill="#E2F3F0" fill-opacity="0.82"/>
   <polygon points="315,330 435,330 375,225" fill="#EAF3F9"/>
   <polygon points="125,400 245,400 185,295" fill="#DCECF6"/>
-  <!-- Visible edges: the near triangular base, all three connectors, and two far-base edges. -->
+  <!-- Visible edges: the near triangular base, the two visible longitudinal connectors,
+       and both sloping edges of the distant triangular base. -->
   <path d="M125 400 L245 400 L185 295 Z
-           M125 400 L315 330
            M245 400 L435 330
            M185 295 L375 225
-           M315 330 L435 330
-           M435 330 L375 225"
+           M375 225 L315 330
+           M375 225 L435 330"
         fill="none" stroke="#16324F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Hidden far-base edge, joining the rear-left and rear-top vertices. -->
-  <path d="M375 225 L315 330" fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <!-- Hidden edges: the two far edges of the lower quadrilateral lateral face. -->
+  <path d="M125 400 L315 330
+           M315 330 L435 330"
+        fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Direct labels and leaders -->
   <text x="108" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#2878B5" text-anchor="start">base</text>
-  <line x1="150" y1="440" x2="177" y2="372" stroke="#2878B5" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
+  <line x1="150" y1="440" x2="210" y2="382" stroke="#2878B5" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
   <text x="300" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#E58A2B" text-anchor="middle">lateral face</text>
   <line x1="300" y1="438" x2="300" y2="375" stroke="#E58A2B" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
   <text x="280" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">2 congruent, parallel triangular bases</text>
@@ -53,17 +55,17 @@
   <polygon points="680,240 630,365 570,420" fill="#E2F3F0" fill-opacity="0.88"/>
   <polygon points="680,240 730,420 790,365" fill="#EAF3F9" fill-opacity="0.24"/>
   <polygon points="680,240 790,365 630,365" fill="#F0ECF7" fill-opacity="0.18"/>
-  <!-- Visible edges for this view: front base, left base edge, and three visible apex edges. -->
+  <!-- Visible edges: front and right base edges, plus the apex edges to the two front vertices and the rear-right vertex. -->
   <path d="M570 420 L730 420
-           M570 420 L630 365
+           M730 420 L790 365
            M680 240 L570 420
            M680 240 L730 420
-           M680 240 L630 365"
-        fill="none" stroke="#16324F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <!-- Hidden edges: the right base edge, rear base edge, and rear-right sloping edge. -->
-  <path d="M730 420 L790 365
-           M630 365 L790 365
            M680 240 L790 365"
+        fill="none" stroke="#16324F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Hidden edges: the left base edge, rear base edge, and apex edge to the far rear-left base vertex. -->
+  <path d="M570 420 L630 365
+           M630 365 L790 365
+           M680 240 L630 365"
         fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Labels identify the defining parts rather than the sloping edges. -->
   <text x="680" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#16324F" text-anchor="middle">apex</text>
