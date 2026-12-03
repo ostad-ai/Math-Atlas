@@ -39,7 +39,7 @@ A **prism** has two congruent, parallel polygonal bases. Its lateral faces join 
 
 <img src="figures/figure_11_2_prisms_and_pyramids.svg" />
 
-*Figure 11.2. A prism has two congruent, parallel polygonal bases joined by lateral faces; a pyramid has one polygonal base and triangular lateral faces meeting at an apex.*
+*Figure 11.2. A prism has two congruent, parallel polygonal bases joined by lateral faces; a pyramid has one polygonal base and triangular lateral faces meeting at an apex. Dashed edges indicate hidden edges.*
 
 A **regular pyramid** has a regular polygon as its base and an apex directly above the base's center. In a right circular cylinder, the bases are congruent circles. A **right circular cone** has a circular base and an apex directly above the center of the base.
 

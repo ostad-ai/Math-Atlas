@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="svg-title svg-desc">
 <title id="svg-title">Figure 11.2. Prisms and pyramids</title>
-<desc id="svg-desc">A triangular prism and a square pyramid are compared. The prism has two congruent, parallel triangular bases joined by lateral faces. The pyramid has one square base and triangular lateral faces meeting at an apex.</desc>
+<desc id="svg-desc">A triangular prism and a square pyramid are compared. Solid strokes indicate visible edges; dashed strokes indicate hidden edges. The prism has two congruent, parallel triangular bases joined by lateral faces. The pyramid has one square base and triangular lateral faces meeting at an apex.</desc>
 <metadata>Creator: Math-Atlas. Visual standard: Math-Atlas Graph Design System v1.0.</metadata>
 <defs>
   <pattern id="wm" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)">
@@ -15,51 +15,64 @@
 <rect x="0" y="0" width="118" height="12" fill="#2A9D8F"/>
 <text x="80" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#2A9D8F" text-anchor="start" letter-spacing="2.3">MATH-ATLAS  /  GEOMETRY</text>
 <text x="80" y="91" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#16324F" text-anchor="start">Prisms and pyramids</text>
-<text x="80" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#64748B" text-anchor="start">Both are polyhedra, but their bases and lateral faces are different.</text>
+<text x="80" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#64748B" text-anchor="start">Solid edges are visible; dashed edges are hidden. Compare the bases and lateral faces.</text>
 <text x="880" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#8A9AAA" text-anchor="end" letter-spacing="1.0">FIGURE  •  11.2</text>
 <rect x="80" y="145" width="800" height="400" rx="12" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1.2"/>
 <g clip-path="url(#plot-clip)">
   <rect x="80" y="145" width="800" height="400" fill="url(#wm)"/>
   <line x1="480" y1="170" x2="480" y2="520" stroke="#DCE4EB" stroke-width="1.5"/>
-  <!-- PRISM: two congruent parallel triangular ends joined by three parallelogram faces. -->
+  <!-- PRISM: one far triangular edge is hidden by the chosen front-left view. -->
   <text x="280" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#16324F" text-anchor="middle" letter-spacing="1">TRIANGULAR PRISM</text>
-  <!-- Far triangular base and three lateral faces -->
-  <polygon points="315,330 435,330 375,225" fill="#EAF3F9" stroke="#2878B5" stroke-width="2.3" stroke-linejoin="round"/>
-  <polygon points="125,400 245,400 435,330 315,330" fill="#FCF1E3" stroke="#E58A2B" stroke-width="2.2" stroke-linejoin="round"/>
-  <polygon points="245,400 185,295 375,225 435,330" fill="#F0ECF7" stroke="#7562A8" stroke-width="2.2" stroke-linejoin="round"/>
-  <polygon points="185,295 125,400 315,330 375,225" fill="#E2F3F0" stroke="#2A9D8F" stroke-width="2.2" stroke-linejoin="round"/>
-  <!-- Near triangular base -->
-  <polygon points="125,400 245,400 185,295" fill="#EAF3F9" stroke="#2878B5" stroke-width="2.8" stroke-linejoin="round"/>
-  <!-- All nine edges: six base edges and three connecting edges -->
-  <path d="M125 400 L245 400 L185 295 Z M315 330 L435 330 L375 225 Z M125 400 L315 330 M245 400 L435 330 M185 295 L375 225" fill="none" stroke="#16324F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M315 330 L435 330 L375 225 Z" fill="none" stroke="#2878B5" stroke-width="2.3" stroke-linejoin="round"/>
+  <!-- Surface fills are separate from edge strokes so hidden edges can be dashed accurately. -->
+  <polygon points="125,400 245,400 435,330 315,330" fill="#FCF1E3"/>
+  <polygon points="245,400 185,295 375,225 435,330" fill="#F0ECF7"/>
+  <polygon points="185,295 125,400 315,330 375,225" fill="#E2F3F0" fill-opacity="0.82"/>
+  <polygon points="315,330 435,330 375,225" fill="#EAF3F9"/>
+  <polygon points="125,400 245,400 185,295" fill="#DCECF6"/>
+  <!-- Visible edges: the near triangular base, all three connectors, and two far-base edges. -->
+  <path d="M125 400 L245 400 L185 295 Z
+           M125 400 L315 330
+           M245 400 L435 330
+           M185 295 L375 225
+           M315 330 L435 330
+           M435 330 L375 225"
+        fill="none" stroke="#16324F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hidden far-base edge, joining the rear-left and rear-top vertices. -->
+  <path d="M375 225 L315 330" fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round"/>
   <!-- Direct labels and leaders -->
   <text x="108" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#2878B5" text-anchor="start">base</text>
   <line x1="150" y1="440" x2="177" y2="372" stroke="#2878B5" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
   <text x="300" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#E58A2B" text-anchor="middle">lateral face</text>
   <line x1="300" y1="438" x2="300" y2="375" stroke="#E58A2B" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
   <text x="280" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">2 congruent, parallel triangular bases</text>
-  <!-- PYRAMID: one square base; four triangular faces meet at one apex. -->
+  <!-- PYRAMID: front and left faces are visible from the chosen view. -->
   <text x="680" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#16324F" text-anchor="middle" letter-spacing="1">SQUARE PYRAMID</text>
-  <!-- Square base in perspective; the far edge and far lateral edge are hidden. -->
-  <polygon points="570,420 730,420 790,365 630,365" fill="#FCF1E3" stroke="#E58A2B" stroke-width="2.4" stroke-linejoin="round"/>
-  <!-- Rear triangular face first; visible front and side faces are layered over it. -->
-  <polygon points="680,240 790,365 630,365" fill="#F0ECF7" fill-opacity="0.45" stroke="#7562A8" stroke-width="2.0" stroke-linejoin="round"/>
-  <polygon points="680,240 570,420 730,420" fill="#FCF1E3" fill-opacity="0.78" stroke="#E58A2B" stroke-width="2.2" stroke-linejoin="round"/>
-  <polygon points="680,240 730,420 790,365" fill="#EAF3F9" fill-opacity="0.78" stroke="#2878B5" stroke-width="2.2" stroke-linejoin="round"/>
-  <polygon points="680,240 630,365 570,420" fill="#E2F3F0" fill-opacity="0.78" stroke="#2A9D8F" stroke-width="2.2" stroke-linejoin="round"/>
-  <!-- Six visible edges -->
-  <path d="M570 420 L730 420 L790 365 M570 420 L630 365 M680 240 L570 420 M680 240 L730 420 M680 240 L630 365" fill="none" stroke="#16324F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <!-- Two hidden edges: far base edge and the lateral edge to the far base vertex. -->
-  <path d="M630 365 L790 365 M680 240 L790 365" fill="none" stroke="#16324F" stroke-width="2.0" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <!-- Base and four triangular-face fills; no polygon outline is allowed to override edge visibility. -->
+  <polygon points="570,420 730,420 790,365 630,365" fill="#FCF1E3"/>
+  <polygon points="680,240 570,420 730,420" fill="#FCF1E3" fill-opacity="0.90"/>
+  <polygon points="680,240 630,365 570,420" fill="#E2F3F0" fill-opacity="0.88"/>
+  <polygon points="680,240 730,420 790,365" fill="#EAF3F9" fill-opacity="0.24"/>
+  <polygon points="680,240 790,365 630,365" fill="#F0ECF7" fill-opacity="0.18"/>
+  <!-- Visible edges for this view: front base, left base edge, and three visible apex edges. -->
+  <path d="M570 420 L730 420
+           M570 420 L630 365
+           M680 240 L570 420
+           M680 240 L730 420
+           M680 240 L630 365"
+        fill="none" stroke="#16324F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Hidden edges: the right base edge, rear base edge, and rear-right sloping edge. -->
+  <path d="M730 420 L790 365
+           M630 365 L790 365
+           M680 240 L790 365"
+        fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Labels identify the defining parts rather than the sloping edges. -->
   <text x="680" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#16324F" text-anchor="middle">apex</text>
   <line x1="680" y1="229" x2="680" y2="237" stroke="#16324F" stroke-width="1.3"/>
   <text x="825" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#2878B5" text-anchor="end">triangular</text>
   <text x="825" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#2878B5" text-anchor="end">lateral face</text>
-  <line x1="804" y1="321" x2="754" y2="335" stroke="#2878B5" stroke-width="1.4" marker-end="url(#arrow-navy)"/>
+  <line x1="804" y1="321" x2="700" y2="350" stroke="#2878B5" stroke-width="1.4" marker-end="url(#arrow-navy)"/>
   <text x="680" y="466" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#E58A2B" text-anchor="middle">one square base</text>
-  <line x1="680" y1="449" x2="680" y2="423" stroke="#E58A2B" stroke-width="1.4" marker-end="url(#arrow-navy)"/>
+  <line x1="680" y1="449" x2="650" y2="420" stroke="#E58A2B" stroke-width="1.4" marker-end="url(#arrow-navy)"/>
   <text x="680" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">triangular faces meet at one apex</text>
 </g>
 <line x1="80" y1="582" x2="880" y2="582" stroke="#DCE4EB" stroke-width="1"/>
