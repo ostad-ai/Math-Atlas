@@ -29,17 +29,17 @@
   <polygon points="185,295 125,400 315,330 375,225" fill="#E2F3F0" fill-opacity="0.82"/>
   <polygon points="315,330 435,330 375,225" fill="#EAF3F9"/>
   <polygon points="125,400 245,400 185,295" fill="#DCECF6"/>
-  <!-- Visible edges: the near triangular base, the two visible longitudinal connectors,
-       and both sloping edges of the distant triangular base. -->
+  <!-- Visible edges: the near triangular base, the visible longitudinal connectors,
+       and the visible far-base edge. -->
   <path d="M125 400 L245 400 L185 295 Z
            M245 400 L435 330
            M185 295 L375 225
-           M375 225 L315 330
            M375 225 L435 330"
         fill="none" stroke="#16324F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Hidden edges: the two far edges of the lower quadrilateral lateral face. -->
+  <!-- Hidden edges: the two far edges of the lower quadrilateral lateral face and the adjacent rear sloping edge of the distant triangular base. -->
   <path d="M125 400 L315 330
-           M315 330 L435 330"
+           M315 330 L435 330
+           M315 330 L375 225"
         fill="none" stroke="#16324F" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Direct labels and leaders -->
   <text x="108" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#2878B5" text-anchor="start">base</text>
