@@ -23,19 +23,15 @@ In this chapter, $B$ denotes the area of a base, $P$ denotes the perimeter of a 
 
 ## 2. Solids and their parts
 
-A **solid** is a three-dimensional geometric object. A polyhedron has flat polygonal faces. A **face** is a flat surface; an **edge** is a segment where two faces meet; a **vertex** is a point where edges meet. A curved solid, such as a cylinder, cone, or sphere, has at least one curved surface.
+A **solid** is a three-dimensional geometric object that occupies space. A flat (plane) figure is two-dimensional: it has length and width but no thickness. A solid extends into a third dimension and has length, width, and height.
+
+Some solids are **polyhedra**: they are bounded entirely by flat polygonal faces. For a polyhedron, a **face** is a flat polygonal surface; an **edge** is a segment where two faces meet; and a **vertex** is a point where edges meet.
+
+Other solids have at least one curved surface. A sphere has a curved surface all around; a cylinder has two flat circular faces and one curved surface; a cone has one flat circular face and one curved surface.
 
 <img src="figures/figure_11_1_solid_parts.svg" />
 
-*Figure 11.1. A right prism has two congruent parallel bases, lateral faces, edges, and vertices.*
-
-A **base** is one of the parallel, congruent faces that determine the lengthwise direction of a prism or cylinder. The **height** of a solid is the perpendicular distance between its bases, or the perpendicular distance from the apex to the base plane of a pyramid or cone. Do not confuse height with a slanted edge.
-
-### Example 1 — Identify parts of a prism
-
-A rectangular prism has dimensions $8$ cm by $5$ cm by $3$ cm. Identify its two bases if the $8$ cm by $5$ cm faces are chosen as bases, and state its height.
-
-**Solution.** The two congruent parallel $8$ cm by $5$ cm rectangles are the bases. The perpendicular distance between them is $3$ cm, so $h=3$ cm. A different pair of opposite faces could be chosen as bases, but the choice must be used consistently.
+*Figure 11.1. Flat figures are two-dimensional; solids extend into three dimensions. A polyhedron has flat faces, edges, and vertices, while a sphere has a curved surface.*
 
 ## 3. Prisms and pyramids
 
@@ -43,7 +39,15 @@ A **prism** has two congruent, parallel polygonal bases. Its lateral faces join 
 
 A **regular pyramid** has a regular polygon as its base and an apex directly above the base's center. In a right circular cylinder, the bases are congruent circles. A **right circular cone** has a circular base and an apex directly above the center of the base.
 
+For a prism or cylinder, a **base** is one of the two parallel, congruent end regions. A pyramid or cone has one base. The **height** of a prism or cylinder is the perpendicular distance between its bases; the height of a pyramid or cone is the perpendicular distance from its apex to the base plane. Height is measured at a right angle to the base plane, not along a slanted edge.
+
 The formulas in this chapter for prism lateral area use **right prisms**. The regular-pyramid formulas use a regular base and a centered apex, so all triangular faces have the same slant height.
+
+### Example 1 — Identify parts of a prism
+
+A rectangular prism has dimensions $8$ cm by $5$ cm by $3$ cm. Identify its two bases if the $8$ cm by $5$ cm faces are chosen as bases, and state its height.
+
+**Solution.** The two congruent parallel $8$ cm by $5$ cm rectangles are the bases. The perpendicular distance between them is $3$ cm, so $h=3$ cm. A different pair of opposite faces could be chosen as bases, but the choice must be used consistently.
 
 ### Example 2 — Classify solids
 

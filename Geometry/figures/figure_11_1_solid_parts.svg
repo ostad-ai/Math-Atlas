@@ -1,14 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="svg-title svg-desc">
-<title id="svg-title">Figure 11.1. Parts of a right prism</title><desc id="svg-desc">The two bases are parallel and congruent; the height is measured perpendicularly.</desc><metadata>Creator: Math-Atlas. Visual standard: Math-Atlas Graph Design System v1.0.</metadata>
-<defs><pattern id="wm" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)"><text x="0" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="5" fill="#16324F" opacity="0.055">MATH-ATLAS</text></pattern><clipPath id="plot-clip"><rect x="80" y="145" width="800" height="400" rx="12"/></clipPath><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#16324F"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2878B5"/></marker></defs>
-<rect width="960" height="640" fill="#F8FBFD"/><rect x="0" y="0" width="960" height="12" fill="#16324F"/><rect x="0" y="0" width="118" height="12" fill="#2A9D8F"/>
+<title id="svg-title">Figure 11.1. What is a solid?</title>
+<desc id="svg-desc">Flat two-dimensional figures are contrasted with three-dimensional solids. A box-shaped polyhedron shows a face, an edge, and a vertex; a sphere shows a curved surface.</desc>
+<metadata>Creator: Math-Atlas. Visual standard: Math-Atlas Graph Design System v1.0.</metadata>
+<defs>
+  <pattern id="wm" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)">
+    <text x="0" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="5" fill="#16324F" opacity="0.055">MATH-ATLAS</text>
+  </pattern>
+  <clipPath id="plot-clip"><rect x="80" y="145" width="800" height="400" rx="12"/></clipPath>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2A9D8F"/></marker>
+  <radialGradient id="sphere-fill" cx="32%" cy="28%" r="72%">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.42" stop-color="#E9E3F3"/>
+    <stop offset="1" stop-color="#A99BCB"/>
+  </radialGradient>
+</defs>
+<rect width="960" height="640" fill="#F8FBFD"/>
+<rect x="0" y="0" width="960" height="12" fill="#16324F"/>
+<rect x="0" y="0" width="118" height="12" fill="#2A9D8F"/>
 <text x="80" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#2A9D8F" text-anchor="start" letter-spacing="2.3">MATH-ATLAS  /  GEOMETRY</text>
-<text x="80" y="91" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#16324F" text-anchor="start">Parts of a right prism</text>
-<text x="80" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#64748B" text-anchor="start">The two bases are parallel and congruent; the height is measured perpendicularly.</text>
+<text x="80" y="91" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#16324F" text-anchor="start">What is a solid?</text>
+<text x="80" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#64748B" text-anchor="start">A solid is three-dimensional: it occupies space and has length, width, and height.</text>
 <text x="880" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#8A9AAA" text-anchor="end" letter-spacing="1.0">FIGURE  •  11.1</text>
 <rect x="80" y="145" width="800" height="400" rx="12" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1.2"/>
-<g clip-path="url(#plot-clip)"><rect x="80" y="145" width="800" height="400" fill="url(#wm)"/><polygon points="360,235 610,235 505.0,180.39999999999998 255.0,180.39999999999998" fill="#F0ECF7" stroke="#7562A8" stroke-width="2.7" stroke-linejoin="round" opacity="1"/><polygon points="610,440 505.0,385.4 505.0,180.39999999999998 610,235" fill="#FCF1E3" stroke="#E58A2B" stroke-width="2.7" stroke-linejoin="round" opacity="1"/><polygon points="360,440 610,440 610,235 360,235" fill="#EAF3F9" stroke="#2878B5" stroke-width="3" stroke-linejoin="round" opacity="1"/><path d="M360 440 L255.0 385.4 L505.0 385.4 L610 440" fill="none" stroke="#16324F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="6 5"/><line x1="360" y1="235" x2="610" y2="235" stroke="#2878B5" stroke-width="3" stroke-linecap="round" opacity="1"/><line x1="610" y1="235" x2="505.0" y2="180.39999999999998" stroke="#E58A2B" stroke-width="3" stroke-linecap="round" opacity="1"/><line x1="505.0" y1="180.39999999999998" x2="255.0" y2="180.39999999999998" stroke="#7562A8" stroke-width="3" stroke-linecap="round" opacity="1"/><text x="460" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#2878B5" text-anchor="middle">base</text><text x="535" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#E58A2B" text-anchor="middle">lateral face</text><text x="350" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#16324F" text-anchor="middle">vertex</text><line x1="592" y1="390" x2="607" y2="390" stroke="#16324F" stroke-width="1.5" stroke-linecap="round" opacity="1"/><text x="585" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#16324F" text-anchor="end">edge</text><line x1="360" y1="440" x2="360" y2="235" stroke="#64748B" stroke-width="2" stroke-linecap="round" opacity="1" stroke-dasharray="6 5"/><text x="330" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#64748B" text-anchor="end">h</text><circle cx="360" cy="235" r="5" fill="#E58A2B" stroke="#E58A2B" stroke-width="1" opacity="1"/><circle cx="610" cy="235" r="5" fill="#E58A2B" stroke="#E58A2B" stroke-width="1" opacity="1"/><rect x="675" y="188" width="150" height="260" rx="12" fill="#E8F5F3" stroke="#DCE4EB" stroke-width="1.3"/><rect x="675" y="188" width="7" height="260" rx="3" fill="#2A9D8F" stroke="none" stroke-width="0"/><text x="699" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#16324F" text-anchor="start">Prism parts</text><text x="699" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#64748B" text-anchor="start">two congruent</text><text x="699" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#64748B" text-anchor="start">parallel bases</text><text x="699" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#64748B" text-anchor="start">height is</text><text x="699" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#64748B" text-anchor="start">perpendicular</text></g>
+<g clip-path="url(#plot-clip)">
+  <rect x="80" y="145" width="800" height="400" fill="url(#wm)"/>
+  <!-- Flat, two-dimensional figures -->
+  <text x="118" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324F" text-anchor="start" letter-spacing="0.7">FLAT FIGURES · 2D</text>
+  <rect x="160" y="250" width="92" height="92" fill="#EAF3F9" stroke="#2878B5" stroke-width="3"/>
+  <text x="206" y="371" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#2878B5" text-anchor="middle">square</text>
+  <circle cx="206" cy="452" r="45" fill="#F0ECF7" stroke="#7562A8" stroke-width="3"/>
+  <text x="206" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#7562A8" text-anchor="middle">circle</text>
+  <text x="206" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="middle">length + width</text>
+  <!-- Transition from a flat figure to an object with depth -->
+  <line x1="300" y1="365" x2="402" y2="365" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+  <text x="351" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#2A9D8F" text-anchor="middle">add depth</text>
+  <!-- Three-dimensional polyhedron; all 12 edges are present. Hidden edges are dashed. -->
+  <text x="455" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324F" text-anchor="start" letter-spacing="0.7">SOLIDS · 3D</text>
+  <!-- Faces -->
+  <polygon points="460,315 625,315 690,270 525,270" fill="#F0ECF7" stroke="#7562A8" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="625,315 690,270 690,410 625,455" fill="#FCF1E3" stroke="#E58A2B" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="460,315 625,315 625,455 460,455" fill="#EAF3F9" stroke="#2878B5" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Visible edges -->
+  <path d="M460 315 L625 315 L625 455 L460 455 Z" fill="none" stroke="#2878B5" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M460 315 L525 270 L690 270 L625 315 M690 270 L690 410 L625 455" fill="none" stroke="#7562A8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="625" y1="315" x2="690" y2="270" stroke="#E58A2B" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="625" y1="455" x2="690" y2="410" stroke="#E58A2B" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Three hidden edges: rear-left vertical, rear-bottom, and lower-left depth edge -->
+  <path d="M525 270 L525 410 L690 410 M460 455 L525 410" fill="none" stroke="#16324F" stroke-width="2.2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Part labels -->
+  <text x="545" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#2878B5" text-anchor="middle">face</text>
+  <text x="420" y="266" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#16324F" text-anchor="start">vertex</text>
+  <line x1="451" y1="272" x2="460" y2="309" stroke="#16324F" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="646" y="482" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#16324F" text-anchor="start">edge</text>
+  <line x1="642" y1="468" x2="626" y2="415" stroke="#16324F" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Curved solid -->
+  <circle cx="790" cy="354" r="53" fill="url(#sphere-fill)" stroke="#7562A8" stroke-width="2.5"/>
+  <path d="M739 354 C760 338 820 338 841 354" fill="none" stroke="#7562A8" stroke-width="1.5" opacity="0.7"/>
+  <path d="M790 301 C760 326 760 382 790 407" fill="none" stroke="#7562A8" stroke-width="1.5" opacity="0.65"/>
+  <text x="790" y="435" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#7562A8" text-anchor="middle">curved surface</text>
+  <text x="790" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="middle">sphere</text>
+  <text x="565" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="middle">polyhedron: flat polygonal faces</text>
+</g>
 <line x1="80" y1="582" x2="880" y2="582" stroke="#DCE4EB" stroke-width="1"/>
 <text x="80" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#16324F" text-anchor="start" letter-spacing="1.5">MATH-ATLAS</text>
 <text x="880" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="0.7">GEOMETRY  •  SURFACE AREA AND VOLUME</text>
