@@ -37,6 +37,10 @@ Other solids have at least one curved surface. A sphere has a curved surface all
 
 A **prism** has two congruent, parallel polygonal bases. Its lateral faces join corresponding sides of the bases. A **right prism** has lateral edges perpendicular to the base planes; its lateral faces are rectangles. A **pyramid** has one polygonal base and triangular lateral faces that meet at a common apex.
 
+<img src="figures/figure_11_2_prisms_and_pyramids.svg" />
+
+*Figure 11.2. A prism has two congruent, parallel polygonal bases joined by lateral faces; a pyramid has one polygonal base and triangular lateral faces meeting at an apex.*
+
 A **regular pyramid** has a regular polygon as its base and an apex directly above the base's center. In a right circular cylinder, the bases are congruent circles. A **right circular cone** has a circular base and an apex directly above the center of the base.
 
 For a prism or cylinder, a **base** is one of the two parallel, congruent end regions. A pyramid or cone has one base. The **height** of a prism or cylinder is the perpendicular distance between its bases; the height of a pyramid or cone is the perpendicular distance from its apex to the base plane. Height is measured at a right angle to the base plane, not along a slanted edge.
@@ -59,9 +63,9 @@ A solid has two parallel congruent pentagonal bases joined by five rectangular f
 
 A **net** is a flat arrangement of all the faces or surfaces of a solid that can be folded to form the solid without gaps or overlaps. The **surface area** is the sum of the areas of all exterior faces or curved surfaces. A net makes the pieces visible so that each exterior region is counted once.
 
-<img src="figures/figure_11_2_rectangular_prism_net.svg" />
+<img src="figures/figure_11_3_rectangular_prism_net.svg" />
 
-*Figure 11.2. A rectangular-prism net contains two congruent copies of each pair of opposite faces.*
+*Figure 11.3. A rectangular-prism net contains two congruent copies of each pair of opposite faces.*
 
 A net must represent the actual faces of the solid. Shared edges are folded together; they are not extra faces. For a closed solid, include every exterior face. For an open container, omit the missing face.
 
@@ -113,9 +117,9 @@ $$
 SA=Ph+2B.
 $$
 
-<img src="figures/figure_11_3_right_prism_surface_area.svg" />
+<img src="figures/figure_11_4_right_prism_surface_area.svg" />
 
-*Figure 11.3. The lateral rectangles unwrap to a strip with total width equal to the base perimeter.*
+*Figure 11.4. The lateral rectangles unwrap to a strip with total width equal to the base perimeter.*
 
 If the prism has an open top, subtract the missing top base. If it is open at both ends, neither base is included. State clearly whether a question asks for lateral area, total area, or the area of a particular set of faces.
 
@@ -144,9 +148,9 @@ $$
 
 A right circular cylinder has two parallel circular bases of radius $r$ and perpendicular height $h$. When its curved surface is unwrapped, it forms a rectangle. One side of that rectangle is $h$; the other is the circumference of a base, $2\pi r$.
 
-<img src="figures/figure_11_4_cylinder_net.svg" />
+<img src="figures/figure_11_5_cylinder_net.svg" />
 
-*Figure 11.4. The cylinder's curved surface unwraps to a rectangle whose width is the base circumference and whose height is the cylinder height.*
+*Figure 11.5. The cylinder's curved surface unwraps to a rectangle whose width is the base circumference and whose height is the cylinder height.*
 
 Thus the lateral area is the rectangle's area. The two circular ends contribute two more base areas.
 
@@ -172,9 +176,9 @@ $$
 
 For an open-top cylinder, include only one circular base, so $SA=2\pi rh+\pi r^2$. For a cylinder with no base faces, only the curved area is counted.
 
-<img src="figures/figure_11_5_cylinder_surface_area.svg" />
+<img src="figures/figure_11_6_cylinder_surface_area.svg" />
 
-*Figure 11.5. A cylinder's total area consists of its curved rectangle and two circular ends.*
+*Figure 11.6. A cylinder's total area consists of its curved rectangle and two circular ends.*
 
 ### Example 8 — Total surface area of a closed cylinder
 
@@ -200,9 +204,9 @@ $$
 
 For a regular pyramid, the **vertical height** $h$ is the perpendicular distance from the apex to the base plane. The **slant height** $\ell$ is the altitude of a triangular lateral face, measured from the apex to the midpoint of a base edge. The base **apothem** $a$ is the perpendicular distance from the base's center to a side.
 
-<img src="figures/figure_11_6_regular_pyramid_slant_height.svg" />
+<img src="figures/figure_11_7_regular_pyramid_slant_height.svg" />
 
-*Figure 11.6. In a regular pyramid, vertical height, base apothem, and face slant height form a right triangle.*
+*Figure 11.7. In a regular pyramid, vertical height, base apothem, and face slant height form a right triangle.*
 
 For a regular right pyramid, these three lengths satisfy
 
@@ -268,9 +272,9 @@ $$
 
 A right circular cone has a circular base of radius $r$, vertical height $h$, and slant height $\ell$. Its curved surface unwraps to a sector of a circle whose radius is $\ell$. The sector's arc length equals the circumference of the cone's base, $2\pi r$.
 
-<img src="figures/figure_11_7_cone_net.svg" />
+<img src="figures/figure_11_8_cone_net.svg" />
 
-*Figure 11.7. The cone's curved surface is a circular sector whose radius is the cone's slant height.*
+*Figure 11.8. The cone's curved surface is a circular sector whose radius is the cone's slant height.*
 
 For a right cone, a cross-section through the axis forms a right triangle:
 
@@ -304,9 +308,9 @@ $$
 SA=\pi r\ell+\pi r^2=\pi r(\ell+r).
 $$
 
-<img src="figures/figure_11_8_cone_surface_area.svg" />
+<img src="figures/figure_11_9_cone_surface_area.svg" />
 
-*Figure 11.8. The cone's lateral sector and circular base together form its total surface.*
+*Figure 11.9. The cone's lateral sector and circular base together form its total surface.*
 
 ### Example 14 — Surface area of a cone
 
@@ -322,9 +326,9 @@ $$
 
 A **sphere** is the set of points in space at a fixed distance $r$ from a center $O$. The distance $r$ is the radius. A plane through the center cuts the sphere in a **great circle**, the largest circular cross-section. A plane that does not pass through the center makes a smaller circular cross-section.
 
-<img src="figures/figure_11_9_sphere_radius.svg" />
+<img src="figures/figure_11_10_sphere_radius.svg" />
 
-*Figure 11.9. A radius joins the center to the spherical surface; a plane through the center makes a great circle.*
+*Figure 11.10. A radius joins the center to the spherical surface; a plane through the center makes a great circle.*
 
 A sphere has no flat faces, edges, or vertices. Its surface is entirely curved. A **hemisphere** is half of a sphere made by cutting through a great circle.
 
@@ -385,9 +389,9 @@ $$
 
 The product has units of area times length, which gives cubic units. A visual way to interpret this is to imagine stacking identical layers, each having area $B$, through a height of $h$.
 
-<img src="figures/figure_11_10_prism_cylinder_volume.svg" />
+<img src="figures/figure_11_11_prism_cylinder_volume.svg" />
 
-*Figure 11.10. A prism and a cylinder with constant base area B and height h have volume B times h.*
+*Figure 11.11. A prism and a cylinder with constant base area B and height h have volume B times h.*
 
 ### Example 18 — Volume of a rectangular prism
 
@@ -441,9 +445,9 @@ $$
 
 The factor $\frac13$ applies to every pyramid, not only a square pyramid. The height is the perpendicular distance from the apex to the base plane, not a slanted edge or face altitude.
 
-<img src="figures/figure_11_11_pyramid_volume.svg" />
+<img src="figures/figure_11_12_pyramid_volume.svg" />
 
-*Figure 11.11. A pyramid's volume is one-third the volume of a prism with the same base area and height.*
+*Figure 11.12. A pyramid's volume is one-third the volume of a prism with the same base area and height.*
 
 ### Example 21 — Volume of a square pyramid
 
@@ -529,9 +533,9 @@ $$
 
 A **composite solid** is formed by combining or removing simpler solids. To find its volume, divide it into familiar parts or subtract a missing part from a larger solid. Added regions are counted once; removed regions are subtracted once. The pieces must not overlap in the decomposition unless the overlap is explicitly subtracted.
 
-<img src="figures/figure_11_12_composite_solid.svg" />
+<img src="figures/figure_11_13_composite_solid.svg" />
 
-*Figure 11.12. A composite solid can be decomposed into a rectangular prism and a cylinder; the shared interface is internal, not an exposed surface.*
+*Figure 11.13. A composite solid can be decomposed into a rectangular prism and a cylinder; the shared interface is internal, not an exposed surface.*
 
 For a prism with a cylindrical part attached without overlap in volume,
 
