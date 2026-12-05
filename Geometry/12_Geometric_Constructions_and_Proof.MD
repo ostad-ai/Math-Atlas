@@ -317,11 +317,11 @@ A **locus** is the complete set of all points that satisfy a stated geometric co
 - every point on the locus satisfies the condition;
 - every point satisfying the condition lies on the locus.
 
-A construction can find a point by intersecting two loci, each representing one condition. Common loci include circles, perpendicular bisectors, angle bisectors, and pairs of parallel lines. Figure 12.12 summarizes three standard distance loci.
+A locus is the complete set of points that satisfy a stated condition, not just one example point. Distance conditions produce several familiar loci: all points a fixed distance from a point form a circle; all points equally distant from two points lie on the perpendicular bisector of the segment joining them; and all points equally distant from two intersecting lines lie on their angle bisectors. In the right-hand panel of Figure 12.12, the two blue lines are labeled $\ell_1$ and $\ell_2$, their intersection is $O$, and the sample point $P$ lies on a dashed angle bisector. The purple segments show the perpendicular distances from $P$ to the two blue lines; both distances are equal. The two dashed angle bisectors together form the complete locus.
 
 <img src="figures/figure_12_12_three_basic_loci.svg" />
 
-*Figure 12.12. A fixed distance from a point gives a circle; equal distances from two points give a perpendicular bisector; equal distances from two intersecting lines give their angle bisectors.*
+*Figure 12.12. The circle is the locus of points at distance d from O, and the perpendicular bisector of AB is the locus of points satisfying PA = PB. In the right panel, ℓ₁ and ℓ₂ are the intersecting blue lines, O is their intersection, and the sample point P lies on a dashed angle bisector; its perpendicular distances to ℓ₁ and ℓ₂ are equal.*
 
 ## 19. Locus of points at a fixed distance from a point
 
@@ -413,7 +413,7 @@ For an acute triangle, the circumcenter lies inside the triangle. For an obtuse 
 
 <img src="figures/figure_12_14_circumcenter_incenter_as_loci.svg" />
 
-*Figure 12.14. Perpendicular bisectors meet at the circumcenter; angle bisectors meet at the incenter.*
+*Figure 12.14. All three perpendicular bisectors meet at circumcenter O; all three internal angle bisectors run from a vertex to the opposite side and meet at incenter I.*
 
 ### Example 21 — Construct the circumcenter
 
