@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Figure 1.1. Angles as rotations</title><desc id="svg-desc">Coordinate axes show a positive 120 degree counterclockwise rotation and a negative 90 degree clockwise rotation from the positive x-axis.</desc>
+<metadata>Creator: Math-Atlas. Visual standard: Math-Atlas Graph Design System v1.0.</metadata>
+<defs>
+ <pattern id="wm-1" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)"><text x="0" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="5" fill="#16324F" opacity="0.055">MATH-ATLAS</text></pattern>
+ <clipPath id="plot-clip-1"><rect x="76" y="145" width="808" height="396" rx="12"/></clipPath>
+ <marker id="arr-blue-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2878B5"/></marker>
+ <marker id="arr-teal-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2A9D8F"/></marker>
+ <marker id="arr-orange-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#E58A2B"/></marker>
+</defs>
+<rect width="960" height="640" fill="#F8FBFD"/>
+<rect x="0" y="0" width="960" height="12" fill="#16324F"/><rect x="0" y="0" width="118" height="12" fill="#2A9D8F"/>
+<text x="92" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2A9D8F" font-weight="700" text-anchor="start" letter-spacing="2.4">MATH-ATLAS  /  TRIGONOMETRY</text>
+<text x="92" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#16324F" font-weight="700" text-anchor="start">Angles as rotations</text>
+<text x="92" y="119" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#64748B" text-anchor="start">A directed angle records both turn size and direction</text>
+<rect x="76" y="145" width="808" height="396" rx="12" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1.2"/>
+<g clip-path="url(#plot-clip-1)">
+ <rect x="76" y="145" width="808" height="396" fill="url(#wm-1)"/>
+<g>
+ <line x1="175" y1="350" x2="510" y2="350" stroke="#16324F" stroke-width="2.2"/><line x1="340" y1="205" x2="340" y2="500" stroke="#16324F" stroke-width="2.2"/>
+ <text x="500" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#16324F" text-anchor="end">positive x-axis</text><text x="350" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16324F">positive y</text>
+ <circle cx="340" cy="350" r="4.5" fill="#C4514A"/>
+ <path d="M 415 350 A 75 75 0 0 0 302.5 285" fill="none" stroke="#2A9D8F" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-teal-1)"/>
+ <line x1="340" y1="350" x2="277" y2="240" stroke="#2A9D8F" stroke-width="4" stroke-linecap="round"/>
+ <text x="248" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#2A9D8F">+120°</text>
+ <path d="M 415 350 A 75 75 0 0 1 340 425" fill="none" stroke="#E58A2B" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-orange-1)"/>
+ <line x1="340" y1="350" x2="340" y2="465" stroke="#E58A2B" stroke-width="4" stroke-linecap="round"/>
+ <text x="357" y="473" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E58A2B">−90°</text>
+ <text x="340" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#64748B">Same initial side; direction determines the sign</text>
+ <rect x="610" y="225" width="220" height="210" rx="14" fill="#EEF4F7" stroke="#DCE4EB"/>
+ <text x="720" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#16324F">Standard position</text>
+ <circle cx="720" cy="345" r="4" fill="#C4514A"/><line x1="650" y1="345" x2="797" y2="345" stroke="#16324F" stroke-width="2.5"/><line x1="720" y1="295" x2="720" y2="395" stroke="#16324F" stroke-width="2"/>
+ <text x="720" y="415" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#64748B">Vertex at the origin</text>
+ </g>
+</g>
+<line x1="92" y1="558" x2="868" y2="558" stroke="#DCE4EB" stroke-width="1.2"/>
+<g transform="translate(92,573) scale(0.72)" aria-label="Math-Atlas graph mark"><rect x="0" y="0" width="38" height="38" rx="9" fill="#16324F"/><path d="M8 29 H31 M10 31 V7" fill="none" stroke="#FFFFFF" stroke-width="1.45" opacity="0.82"/><path d="M11 25 C15 25 17 12 22 12 C26 12 27 19 31 19" fill="none" stroke="#2A9D8F" stroke-width="2.6" stroke-linecap="round"/><circle cx="22" cy="12" r="2.6" fill="#E58A2B" stroke="#FFFFFF" stroke-width="0.8"/></g>
+<text x="126" y="598" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-weight="700" text-anchor="start" letter-spacing="1.2">MATH-ATLAS</text>
+<text x="868" y="596" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748B" font-weight="700" text-anchor="end" letter-spacing="0.8">TRIGONOMETRY 01  •  GRAPH LANGUAGE V1.0</text>
+</svg>
