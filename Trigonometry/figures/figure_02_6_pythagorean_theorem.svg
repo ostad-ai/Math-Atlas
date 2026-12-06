@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">The Pythagorean theorem completes the triangle</title>
+<desc id="svg-desc">Use the right-angle relationship to find a missing side before using trigonometric ratios. This Math-Atlas figure explains right-triangle trigonometry using labelled sides and angle relationships.</desc>
+<metadata><dc:creator>Math-Atlas</dc:creator><dc:title>The Pythagorean theorem completes the triangle</dc:title><dc:description>Use the right-angle relationship to find a missing side before using trigonometric ratios.</dc:description></metadata>
+<defs>
+ <pattern id="ma-watermark" patternUnits="userSpaceOnUse" width="430" height="220" patternTransform="rotate(-24)"><text x="0" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="5" fill="#16324F" opacity="0.065">MATH-ATLAS</text></pattern>
+ <clipPath id="plot-clip"><rect x="92" y="150" width="776" height="360" rx="10"/></clipPath>
+ <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#16324F"/></marker>
+ <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2878B5"/></marker>
+</defs>
+<rect width="960" height="640" fill="#F8FBFD"/>
+<rect x="0" y="0" width="960" height="12" fill="#16324F"/><rect x="0" y="0" width="118" height="12" fill="#2A9D8F"/>
+<text x="92" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#2A9D8F" letter-spacing="2.4">MATH-ATLAS  /  TRIGONOMETRY</text>
+<text x="92" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#16324F" >The Pythagorean theorem completes the triangle</text>
+<text x="92" y="117" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#64748B" >Use the right-angle relationship to find a missing side before using trigonometric ratios.</text>
+<text x="868" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="end" fill="#64748B" letter-spacing="1.2">FIGURE 02.6</text>
+<rect x="92" y="150" width="776" height="360" rx="10" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1" filter="url(#soft-shadow)"/>
+<defs><filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#16324F" flood-opacity="0.08"/></filter></defs>
+<g clip-path="url(#plot-clip)"><rect x="92" y="150" width="776" height="360" fill="url(#ma-watermark)"/>
+<polygon points="230,455 700,455 700,260" fill="#EEF4F8"/>
+<path d="M230 455 L700 455 L700 260 Z" fill="none" stroke="#16324F" stroke-width="3.5"/>
+<path d="M678 455 L678 433 L700 433" fill="none" stroke="#2A9D8F" stroke-width="2.8"/>
+<line x1="230" y1="455" x2="700" y2="455" stroke="#2878B5" stroke-width="5"/>
+<line x1="700" y1="455" x2="700" y2="260" stroke="#E58A2B" stroke-width="5"/>
+<line x1="230" y1="455" x2="700" y2="260" stroke="#16324F" stroke-width="5"/>
+<text x="466" y="488" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#2878B5" >12</text><text x="722" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#E58A2B" >5</text><text x="435" y="365" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#16324F" >x</text><rect x="260" y="184" width="275" height="70" rx="10" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1" /><text x="280" y="212" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#16324F" >x² = 12² + 5²</text><text x="280" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#2878B5" >x = √169 = 13</text></g>
+<rect x="92" y="524" width="620" height="23" rx="11" fill="#EEF4F8" stroke="#EEF4F8" stroke-width="0" />
+<text x="108" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="start" fill="#64748B" letter-spacing="0.35">For legs a and b and hypotenuse c: a² + b² = c².</text>
+<line x1="92" y1="558" x2="868" y2="558" stroke="#DCE4EB" stroke-width="1.2"/>
+<g transform="translate(92,573) scale(0.72)" aria-label="Math-Atlas graph mark"><rect width="38" height="38" rx="9" fill="#16324F"/><path d="M8 29 H31 M10 31 V7" fill="none" stroke="#FFFFFF" stroke-width="1.45" opacity="0.82"/><path d="M11 25 C15 25 17 12 22 12 C26 12 27 19 31 19" fill="none" stroke="#2A9D8F" stroke-width="2.6" stroke-linecap="round"/><circle cx="22" cy="12" r="2.6" fill="#E58A2B" stroke="#FFFFFF" stroke-width="0.8"/></g>
+<text x="126" y="598" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#16324F" letter-spacing="1.2">MATH-ATLAS</text>
+<text x="868" y="596" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="end" fill="#64748B" letter-spacing="1.1">MATH-ATLAS GRAPH LANGUAGE  •  V1.0</text>
+</svg>
