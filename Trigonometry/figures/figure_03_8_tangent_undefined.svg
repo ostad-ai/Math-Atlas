@@ -1,24 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="f3_8_title f3_8_desc">
-<title id="f3_8_title">Where tangent is undefined</title><desc id="f3_8_desc">The unit circle highlights its top and bottom points, where x equals zero and tangent sine over cosine is undefined.</desc>
-<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><cc:Work rdf:about=""><dc:creator><cc:Agent><dc:title>Math-Atlas</dc:title></cc:Agent></dc:creator><dc:title>Where tangent is undefined</dc:title><dc:description>The unit circle highlights its top and bottom points, where x equals zero and tangent sine over cosine is undefined.</dc:description></cc:Work></rdf:RDF></metadata>
+<title id="f3_8_title">Tangent is undefined at two vertical unit-circle angles</title>
+<desc id="f3_8_desc">Two separate unit-circle diagrams compare theta equals pi over two and theta equals three pi over two. In each diagram the initial side is the positive x-axis and the terminal side is vertical. The terminal points are P zero comma one and Q zero comma negative one, so cosine is zero and tangent, sine divided by cosine, is undefined. The second angle is shown as a positive counterclockwise rotation of three pi over two.</desc>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><cc:Work rdf:about=""><dc:creator><cc:Agent><dc:title>Math-Atlas</dc:title></cc:Agent></dc:creator><dc:title>Tangent is undefined at two vertical unit-circle angles</dc:title><dc:description>Separate unit-circle diagrams for theta equals pi over two and three pi over two.</dc:description></cc:Work></rdf:RDF></metadata>
 <defs>
  <pattern id="f3_8_wm" width="230" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><text x="10" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#16324F" opacity="0.045">MATH-ATLAS</text></pattern>
- <marker id="f_arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16324F"/></marker>
- <marker id="f_blueArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2878B5"/></marker>
+ <marker id="f3_8_axisArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#16324F"/></marker>
+ <marker id="f3_8_turnArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2A9D8F"/></marker>
 </defs>
-<rect width="960" height="640" fill="#F8FBFD"/><rect x="0" y="0" width="960" height="12" fill="#16324F"/><rect x="0" y="0" width="178" height="12" fill="#2A9D8F"/>
-<text x="38" y="39" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#2A9D8F" font-weight="bold" text-anchor="start" style="" letter-spacing="1.3">TRIGONOMETRY  /  CHAPTER 03</text>
-<text x="38" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#16324F" font-weight="bold" text-anchor="start" style="" >Where tangent is undefined</text>
-<text x="38" y="101" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#64748B" font-weight="normal" text-anchor="start" style="" >Tangent requires a nonzero x-coordinate, so vertical terminal sides are excluded.</text>
-<text x="922" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" font-weight="bold" text-anchor="end" style="" letter-spacing="1">FIGURE 3.8</text>
+<rect width="960" height="640" fill="#F8FBFD"/>
+<rect x="0" y="0" width="960" height="12" fill="#16324F"/><rect x="0" y="0" width="178" height="12" fill="#2A9D8F"/>
+<text x="38" y="39" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#2A9D8F" font-weight="bold" letter-spacing="1.3">TRIGONOMETRY  /  CHAPTER 03</text>
+<text x="38" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#16324F" font-weight="bold">Where tangent is undefined</text>
+<text x="38" y="101" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#64748B">Two vertical terminal directions: each makes the cosine equal to zero.</text>
+<text x="922" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" font-weight="bold" text-anchor="end" letter-spacing="1">FIGURE 3.8</text>
 <rect x="30" y="130" width="900" height="425" rx="17" fill="#FFFFFF" stroke="#DCE4EB" stroke-width="1.2"/>
 <rect x="31" y="131" width="898" height="423" rx="16" fill="url(#f3_8_wm)"/>
+
+<!-- CASE 1: theta = pi/2 -->
+<rect x="45" y="143" width="420" height="348" rx="13" fill="#FFFFFF" fill-opacity="0.78" stroke="#DCE4EB" stroke-width="1.1"/>
+<text x="255" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16324F" font-weight="bold" text-anchor="middle">θ = π/2</text>
+<text x="255" y="191" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">A positive 90° counterclockwise turn</text>
+<!-- axes, deliberately behind transparent unit circle -->
+<line x1="105" y1="315" x2="414" y2="315" stroke="#16324F" stroke-width="1.8" marker-end="url(#f3_8_axisArrow)"/>
+<line x1="255" y1="438" x2="255" y2="198" stroke="#16324F" stroke-width="1.8" marker-end="url(#f3_8_axisArrow)"/>
+<circle cx="255" cy="315" r="100" fill="none" stroke="#2878B5" stroke-width="2.8"/>
+<!-- initial side: positive x -->
+<line x1="255" y1="315" x2="355" y2="315" stroke="#E58A2B" stroke-width="4.2" stroke-linecap="round"/>
+<!-- terminal side: positive y -->
+<line x1="255" y1="315" x2="255" y2="215" stroke="#2A9D8F" stroke-width="4.2" stroke-linecap="round"/>
+<!-- positive counterclockwise quarter-turn -->
+<path d="M 300 315 A 45 45 0 0 0 255 270" fill="none" stroke="#2A9D8F" stroke-width="3.3" stroke-linecap="round"/>
+<text x="304" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2A9D8F" font-weight="bold">θ</text>
+<circle cx="255" cy="215" r="7.5" fill="#C4514A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#16324F" font-weight="bold">P(0, 1)</text>
+<text x="422" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-style="italic" font-weight="bold">x</text>
+<text x="263" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-style="italic" font-weight="bold">y</text>
+<text x="244" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#16324F" font-weight="bold" text-anchor="end">O</text>
+<rect x="69" y="440" width="372" height="34" rx="8" fill="#F8EDEC" stroke="#C4514A" stroke-width="0.8"/>
+<text x="255" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#16324F" font-weight="bold" text-anchor="middle">cos(π/2) = 0  ⇒  tan(π/2) is undefined</text>
+
+<!-- CASE 2: theta = 3pi/2 -->
+<rect x="495" y="143" width="420" height="348" rx="13" fill="#FFFFFF" fill-opacity="0.78" stroke="#DCE4EB" stroke-width="1.1"/>
+<text x="705" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16324F" font-weight="bold" text-anchor="middle">θ = 3π/2</text>
+<text x="705" y="191" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">A positive 270° counterclockwise turn</text>
+<!-- axes, deliberately behind transparent unit circle -->
+<line x1="555" y1="315" x2="864" y2="315" stroke="#16324F" stroke-width="1.8" marker-end="url(#f3_8_axisArrow)"/>
+<line x1="705" y1="438" x2="705" y2="198" stroke="#16324F" stroke-width="1.8" marker-end="url(#f3_8_axisArrow)"/>
+<circle cx="705" cy="315" r="100" fill="none" stroke="#2878B5" stroke-width="2.8"/>
+<!-- initial side: positive x -->
+<line x1="705" y1="315" x2="805" y2="315" stroke="#E58A2B" stroke-width="4.2" stroke-linecap="round"/>
+<!-- terminal side: negative y -->
+<line x1="705" y1="315" x2="705" y2="415" stroke="#2A9D8F" stroke-width="4.2" stroke-linecap="round"/>
+<!-- positive counterclockwise three-quarter turn: +x, around the top and left, to -y -->
+<path d="M 752 315 A 47 47 0 1 0 705 362" fill="none" stroke="#2A9D8F" stroke-width="3.3" stroke-linecap="round"/>
+<text x="650" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2A9D8F" font-weight="bold">θ</text>
+<circle cx="705" cy="415" r="7.5" fill="#C4514A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="719" y="429" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#16324F" font-weight="bold">Q(0, −1)</text>
+<text x="872" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-style="italic" font-weight="bold">x</text>
+<text x="713" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-style="italic" font-weight="bold">y</text>
+<text x="694" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#16324F" font-weight="bold" text-anchor="end">O</text>
+<rect x="519" y="440" width="372" height="34" rx="8" fill="#F8EDEC" stroke="#C4514A" stroke-width="0.8"/>
+<text x="705" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#16324F" font-weight="bold" text-anchor="middle">cos(3π/2) = 0  ⇒  tan(3π/2) is undefined</text>
+
+<!-- shared conclusion -->
+<rect x="72" y="502" width="816" height="42" rx="9" fill="#EEF4F8" stroke="#DCE4EB" stroke-width="0.8"/>
+<text x="480" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.7" fill="#16324F" font-weight="bold" text-anchor="middle">Both terminal points have x = cos θ = 0, so tan θ = sin θ / cos θ is undefined.</text>
+<text x="480" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#2878B5" font-weight="bold" text-anchor="middle">General form: θ = π/2 + kπ,  k ∈ ℤ</text>
+
 <line x1="30" y1="580" x2="930" y2="580" stroke="#DCE4EB" stroke-width="1.2"/>
 <!-- Math-Atlas graph-mark -->
 <rect x="38" y="590" width="28" height="28" rx="6" fill="#16324F"/>
 <line x1="45" y1="611" x2="45" y2="596" stroke="#FFFFFF" stroke-width="1.5"/><line x1="45" y1="611" x2="60" y2="611" stroke="#FFFFFF" stroke-width="1.5"/>
 <path d="M47 608 Q51 601 57 598" fill="none" stroke="#2A9D8F" stroke-width="2.3"/><circle cx="57" cy="598" r="2.4" fill="#C4514A"/>
-<text x="76" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#16324F" font-weight="bold" text-anchor="start" style="" letter-spacing="1.1">MATH-ATLAS</text>
-<text x="920" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748B" font-weight="normal" text-anchor="end" style="" >UNIT CIRCLE  •  3.8</text>
-<line x1="285" y1="350" x2="675" y2="350" stroke="#16324F" stroke-width="2" stroke-linecap="round" marker-end="url(#f_arrow)"/><line x1="480" y1="500" x2="480" y2="155" stroke="#16324F" stroke-width="2" stroke-linecap="round" marker-end="url(#f_arrow)"/><text x="687" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16324F" font-weight="bold" text-anchor="start" style="font-style:italic;" >x</text><text x="490" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16324F" font-weight="bold" text-anchor="start" style="font-style:italic;" >y</text><text x="468" y="368" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#16324F" font-weight="bold" text-anchor="end" style="" >O</text><circle cx="480" cy="350" r="150" fill="#FFFFFF" stroke="#2878B5" stroke-width="3" /><line x1="480" y1="165" x2="480" y2="535" stroke="#C4514A" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5" /><circle cx="480.0" cy="200.0" r="9" fill="#F8EDEC" stroke="#C4514A" stroke-width="2.5" /><circle cx="480.0" cy="500.0" r="9" fill="#F8EDEC" stroke="#C4514A" stroke-width="2.5" /><text x="504" y="185" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#C4514A" font-weight="bold" text-anchor="start" style="" >cos θ = 0</text><text x="504" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#C4514A" font-weight="bold" text-anchor="start" style="" >cos θ = 0</text><rect x="82" y="195" width="245" height="72" rx="10" fill="#F8EDEC" stroke="#C4514A" stroke-width="1" /><text x="204" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16324F" font-weight="bold" text-anchor="middle" style="" >θ = π/2</text><text x="204" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#C4514A" font-weight="bold" text-anchor="middle" style="" >tan θ is undefined</text><rect x="635" y="430" width="245" height="72" rx="10" fill="#F8EDEC" stroke="#C4514A" stroke-width="1" /><text x="757" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16324F" font-weight="bold" text-anchor="middle" style="" >θ = 3π/2</text><text x="757" y="484" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#C4514A" font-weight="bold" text-anchor="middle" style="" >tan θ is undefined</text><text x="80" y="535" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B" font-weight="normal" text-anchor="start" style="" >General: θ = π/2 + kπ, k ∈ ℤ</text></svg>
+<text x="76" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#16324F" font-weight="bold" letter-spacing="1.1">MATH-ATLAS</text>
+<text x="920" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="end">UNIT CIRCLE  •  3.8</text>
+</svg>
