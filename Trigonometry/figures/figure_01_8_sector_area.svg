@@ -26,7 +26,7 @@
  <path d="M450 360 A50 50 0 0 0 417.1 313.0" fill="none" stroke="#E58A2B" stroke-width="3"/>
  <circle cx="400" cy="360" r="4.5" fill="#C4514A"/>
  <text x="489" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#2878B5">r</text>
- <text x="433" y="306" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E58A2B">θ</text>
+ <text x="421" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E58A2B">θ</text>
  <text x="469" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#7562A8">sector</text>
  <rect x="620" y="205" width="220" height="260" rx="14" fill="#EEF4F7" stroke="#DCE4EB"/>
  <text x="730" y="245" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#16324F">Sector area</text>
