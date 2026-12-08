@@ -80,7 +80,7 @@ The angle must be located in the correct quadrant before applying a formula. Do 
 
 <img src="figures/figure_04_2_reference_angle_four_quadrants.svg" />
 
-*Figure 4.2. The reference angle is measured to the nearest x-axis ray in each quadrant.*
+*Figure 4.2. Purple θ is measured counterclockwise from the positive x-axis; each panel formula gives the corresponding reference angle α.*
 
 ### Example 4 — Apply the Quadrant II formula
 
@@ -414,7 +414,7 @@ The four quadrants can be compared using the same $30^\circ$ reference angle. Th
 
 <img src="figures/figure_04_8_same_reference_angle_four_quadrants.svg" />
 
-*Figure 4.8. Four angles with a 30° reference angle have matching coordinate magnitudes and quadrant-dependent signs.*
+*Figure 4.8. Each full angle is measured counterclockwise from the positive x-axis; the common 30° reference angle is retained in the formulas only.*
 
 ### Example 28 — Evaluate cosine at 150 degrees
 
