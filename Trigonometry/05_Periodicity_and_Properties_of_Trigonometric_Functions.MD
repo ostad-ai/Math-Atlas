@@ -530,18 +530,18 @@ This is a Quadrant II angle. Therefore sine is positive, cosine is negative, and
 The **domain** is the set of allowable inputs; the **range** is the set of outputs a function can produce. Sine and cosine are defined for every real angle because every real angle determines a point on the unit circle. Each coordinate of a point on the unit circle lies between $-1$ and $1$, inclusive:
 
 $$
-\operatorname{Dom}(\sin)=\operatorname{Dom}(\cos)=\mathbb R,
+\mathrm{Dom}(\sin)=\mathrm{Dom}(\cos)=\mathbb R,
 \qquad
-\operatorname{Range}(\sin)=\operatorname{Range}(\cos)=[-1,1].
+\mathrm{Range}(\sin)=\mathrm{Range}(\cos)=[-1,1].
 $$
 
 Tangent is undefined when cosine is zero. Its domain excludes the vertical-axis angles, but its range is all real numbers:
 
 $$
-\operatorname{Dom}(\tan)
-=\mathbb R\setminus\left\{\frac\pi2+k\pi:k\in\mathbb Z\right\},
+\mathrm{Dom}(\tan)
+=\mathbb R\setminus\left\{\frac{\pi}{2}+k\pi \mid k\in\mathbb Z\right\},
 \qquad
-\operatorname{Range}(\tan)=\mathbb R.
+\mathrm{Range}(\tan)=\mathbb R.
 $$
 
 A domain restriction and a range restriction are different statements. For tangent, the excluded inputs do not mean that large outputs are excluded: every real output value occurs at some allowable input.
@@ -557,9 +557,9 @@ State the domain and range of $f(x)=\cos x$.
 **Solution.** Cosine is defined for every real input, and its values are horizontal coordinates on the unit circle. Therefore
 
 $$
-\operatorname{Dom}(f)=\mathbb R,
+\mathrm{Dom}(f)=\mathbb R,
 \qquad
-\operatorname{Range}(f)=[-1,1].
+\mathrm{Range}(f)=[-1,1].
 $$
 
 ### Example 26 — Check whether an input is in the tangent domain
