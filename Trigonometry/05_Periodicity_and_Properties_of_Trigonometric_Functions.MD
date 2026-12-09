@@ -539,7 +539,7 @@ Tangent is undefined when cosine is zero. Its domain excludes the vertical-axis 
 
 $$
 \mathrm{Dom}(\tan)
-=\mathbb R\setminus\left\{\frac{\pi}{2}+k\pi \mid k\in\mathbb Z\right\},
+=\mathbb R\setminus\{\frac{\pi}{2}+k\pi\mid k\in\mathbb Z\},
 \qquad
 \mathrm{Range}(\tan)=\mathbb R.
 $$
